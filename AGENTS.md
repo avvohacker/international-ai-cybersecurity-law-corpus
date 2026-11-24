@@ -39,9 +39,15 @@ python3 tools/make_manifest.py             # regenerate manifests after file cha
 
 ## Git and publication
 
+- The remote is
+  `https://github.com/avvohacker/international-ai-cybersecurity-law-corpus`
+  (renamed from `international-ai-law-corpus`); use the current name in
+  documentation, code and links.
 - The sole author for every commit is `Avvohacker <avvohacker@gmail.com>`.
 - Do not commit caches, virtual environments, secrets or files outside the
   repository.
+- If a push is rejected, resolve the divergence without discarding user
+  changes, then push. Do not force-push.
 
 ## Output
 
