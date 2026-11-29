@@ -1,13 +1,13 @@
 {
-  "checked": 285,
-  "audited_on": "2026-11-27",
+  "checked": 287,
+  "audited_on": "2026-11-29",
   "scope": "catalog",
-  "instruments": 81,
+  "instruments": 82,
   "summary": {
-    "ok": 181,
-    "anti_bot": 90,
+    "ok": 188,
+    "anti_bot": 87,
     "broken": 0,
-    "transient": 14,
+    "transient": 12,
     "live_but_unreachable": 3
   },
   "results": [
@@ -176,9 +176,9 @@
       "source_id": "las-convention-text",
       "label": "League of Arab States",
       "url": "https://web.archive.org/web/20240423123401/https://www.leagueofarabstates.net/ar/legalnetwork/Documents/%D8%A7%D9%84%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%84%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9%20%D8%AC%D8%B1%D8%A7%D8%A6%D9%85%20%D8%AA%D9%82%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA.pdf",
-      "status": 429,
-      "outcome": "anti_bot",
-      "reason": "http_429",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
@@ -576,10 +576,10 @@
       "source_id": "ccw-gge-page",
       "label": "United Nations Office for Disarmament Affairs",
       "url": "https://meetings.unoda.org/meeting/79329",
-      "status": null,
-      "outcome": "transient",
-      "reason": "timeout",
-      "detail": "TimeoutError"
+      "status": 200,
+      "outcome": "anti_bot",
+      "reason": "challenge_on_200",
+      "detail": ""
     },
     {
       "instrument_id": "ccw-gge-laws-2026",
@@ -756,9 +756,9 @@
       "source_id": "cis-minsk-english",
       "label": "Prosecutor General's Office of Azerbaijan",
       "url": "https://web.archive.org/web/20220320005205/https://copat.gov.az/docs/Qanunvericilik/Agreement%20on%20Cooperation%20in%20Combating%20Offences%20related%20to%20Computer%20Information%20-%20Commonwealth%20of%20Independent%20States.pdf",
-      "status": 200,
-      "outcome": "ok",
-      "reason": "http_2xx",
+      "status": 429,
+      "outcome": "anti_bot",
+      "reason": "http_429",
       "detail": ""
     },
     {
@@ -936,9 +936,9 @@
       "source_id": "coe-report",
       "label": "Council of Europe Treaty Office",
       "url": "https://web.archive.org/web/20261117082757/https://rm.coe.int/1680afae67",
-      "status": 429,
-      "outcome": "anti_bot",
-      "reason": "http_429",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
@@ -976,9 +976,9 @@
       "source_id": "stored-wayback-official",
       "label": "Official PDF, archived copy",
       "url": "https://web.archive.org/web/2024/https://rm.coe.int/168008160f",
-      "status": 429,
-      "outcome": "anti_bot",
-      "reason": "http_429",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
@@ -1036,10 +1036,10 @@
       "source_id": "depa-mfat-overview",
       "label": "New Zealand Ministry of Foreign Affairs and Trade",
       "url": "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/digital-economy-partnership-agreement-depa/overview",
-      "status": null,
-      "outcome": "transient",
-      "reason": "timeout",
-      "detail": "TimeoutError"
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
+      "detail": ""
     },
     {
       "instrument_id": "depa-2020",
@@ -1776,9 +1776,9 @@
       "source_id": "paris-call-page",
       "label": "Official homepage counters",
       "url": "https://web.archive.org/web/20251117075315/https://pariscall.international/en",
-      "status": 429,
-      "outcome": "anti_bot",
-      "reason": "http_429",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
@@ -2472,9 +2472,9 @@
       "source_id": "unesdoc-pdf",
       "label": "UNESCO Digital Library",
       "url": "https://web.archive.org/web/20261029235825/https://unesdoc.unesco.org/in/rest/annotationSVC/DownloadWatermarkedAttachment/attach_import_75c9fb6b-92a6-4982-b772-79f540c9fc39?_=381137eng.pdf",
-      "status": 429,
-      "outcome": "anti_bot",
-      "reason": "http_429",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
@@ -2485,6 +2485,26 @@
       "status": 403,
       "outcome": "anti_bot",
       "reason": "http_403",
+      "detail": ""
+    },
+    {
+      "instrument_id": "us-china-cyber-2015",
+      "source_id": "whitehouse-factsheet-2015",
+      "label": "The White House, Office of the Press Secretary",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/fact-sheet-president-xi-jinpings-state-visit-united-states",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
+      "detail": ""
+    },
+    {
+      "instrument_id": "us-china-cyber-2015",
+      "source_id": "whitehouse-remarks-2015",
+      "label": "The White House, Office of the Press Secretary",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/remarks-president-obama-and-president-xi-peoples-republic-china-joint",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
