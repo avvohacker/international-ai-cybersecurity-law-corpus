@@ -1,0 +1,308 @@
+{
+  "binding_status": "binding",
+  "category": "agreement_ai_provisions",
+  "dates": {
+    "entered_into_force": "2026-03-01",
+    "notes": "Signed at Bern on 25 September 2025. Entered into force for Norway and Singapore on 1 March 2026, the first day of the third month after their instruments of ratification were deposited (Norway 7 November 2025; Singapore 4 December 2025). Iceland, Liechtenstein and Switzerland signed but have not ratified.",
+    "signed": "2025-09-25",
+    "verified_on": "2026-11-29"
+  },
+  "domains": [
+    "ai"
+  ],
+  "gaps": [
+    "No full text was stored: the official EFTA PDF was read for Article 36-W and Article 3, so the record is metadata-only.",
+    "Article 36-W is a dedicated AI article, but its operative language is cooperative ('may cooperate', 'recognise'); it creates no AI-specific prohibition, standard, market-access condition or enforcement mechanism.",
+    "The Agreement is in force only for Norway and Singapore; Iceland, Liechtenstein and Switzerland have signed but not ratified.",
+    "Only the English original was read; the Agreement was done in one original in English.",
+    "No meeting, joint project or other output under Article 36-W or Article 36-S was verified.",
+    "No separate depositary notification was read; the Fedlex status table is the source for the ratification dates and in-force status."
+  ],
+  "id": "esdea-2025",
+  "instrument_type": "agreement",
+  "issuer": [
+    {
+      "name": "EFTA States (Iceland, Liechtenstein, Norway and Switzerland) and Singapore",
+      "role": "co_issuer"
+    }
+  ],
+  "languages": {
+    "authentic": [
+      "en"
+    ],
+    "note": "The Agreement was done at Bern on 25 September 2025 in one original in English, deposited with the Depositary of the Free Trade Agreement.",
+    "translations": []
+  },
+  "legal_nature": {
+    "qualification": "treaty",
+    "rationale": "A binding agreement amending the EFTA–Singapore Free Trade Agreement by inserting a Digital Economy chapter, with entry into force under Article 3 and a dedicated Artificial Intelligence article (Article 36-W). It is not AI-specific.",
+    "source_ids": [
+      "efta-text",
+      "fedlex-status"
+    ]
+  },
+  "parties": {
+    "act": "treaty_signature",
+    "as_of": "2026-11-29",
+    "counts": {
+      "accessions": {
+        "basis": "not_applicable",
+        "note": "No accession procedure or third-party accession is recorded; the Agreement is open to the EFTA States and Singapore as the Parties to the Free Trade Agreement.",
+        "total": null,
+        "verified": 0
+      },
+      "ratifications": {
+        "basis": "verified_total",
+        "source_ids": [
+          "fedlex-status"
+        ],
+        "total": 2,
+        "verified": 2
+      },
+      "signatures": {
+        "basis": "verified_total",
+        "source_ids": [
+          "efta-text",
+          "fedlex-status"
+        ],
+        "total": 5,
+        "verified": 5
+      }
+    },
+    "declarations": [],
+    "entries": [
+      {
+        "notes": [
+          "Signed; no ratification recorded on the Fedlex status table as of 29 November 2026."
+        ],
+        "party": "Iceland",
+        "role": "signatory",
+        "signature": "2025-09-25"
+      },
+      {
+        "notes": [
+          "Signed; no ratification recorded on the Fedlex status table as of 29 November 2026."
+        ],
+        "party": "Liechtenstein",
+        "role": "signatory",
+        "signature": "2025-09-25"
+      },
+      {
+        "entry_into_force": "2026-03-01",
+        "notes": [
+          "Instrument of ratification deposited on 7 November 2025; in force on 1 March 2026."
+        ],
+        "party": "Norway",
+        "ratification": "2025-11-07",
+        "role": "party",
+        "signature": "2025-09-25"
+      },
+      {
+        "entry_into_force": "2026-03-01",
+        "notes": [
+          "Instrument of ratification deposited on 4 December 2025; in force on 1 March 2026."
+        ],
+        "party": "Singapore",
+        "ratification": "2025-12-04",
+        "role": "party",
+        "signature": "2025-09-25"
+      },
+      {
+        "notes": [
+          "Signed; no ratification recorded on the Fedlex status table as of 29 November 2026."
+        ],
+        "party": "Switzerland",
+        "role": "signatory",
+        "signature": "2025-09-25"
+      }
+    ],
+    "notifications": [],
+    "objections": [],
+    "reservations": [],
+    "source_ids": [
+      "efta-text",
+      "fedlex-status",
+      "efta-page",
+      "mti-esdea"
+    ],
+    "summary": "Five signatories: Iceland, Liechtenstein, Norway, Switzerland and Singapore. Norway and Singapore are Parties in force from 1 March 2026; Iceland, Liechtenstein and Switzerland have signed but not ratified.",
+    "unknowns": [
+      "No separate depositary notification was read; the Fedlex status table records the signatures, ratifications and entry into force.",
+      "The Agreement is not in force for Iceland, Liechtenstein or Switzerland; their ratification processes are pending."
+    ],
+    "withdrawals": []
+  },
+  "provenance": {
+    "assertions": [
+      {
+        "date": "2026-11-29",
+        "field": "status",
+        "locator": "EFTA Singapore page: entry into force on 1 March 2026 for Norway and Singapore; Singapore MTI release of 1 March 2026; Fedlex status table",
+        "method": "official_page_read",
+        "source_ids": [
+          "efta-page",
+          "mti-esdea",
+          "fedlex-status"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "parties",
+        "locator": "Fedlex status table: Iceland, Liechtenstein, Norway, Singapore and Switzerland signed; Norway and Singapore ratified and are in force",
+        "method": "registry_read",
+        "source_ids": [
+          "fedlex-status"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "counts",
+        "locator": "Fedlex status table: five signatures; Norway ratification 7 November 2025 and Singapore ratification 4 December 2025; both in force 1 March 2026",
+        "method": "registry_read",
+        "source_ids": [
+          "fedlex-status"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "provisions",
+        "locator": "Article 36-W (Artificial Intelligence) and Article 3 (Entry into Force)",
+        "method": "official_text_read",
+        "source_ids": [
+          "efta-text"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "legal_nature",
+        "locator": "Article 1 (Amendment of the Free Trade Agreement), Article 3 (Entry into Force) and Article 36-W",
+        "method": "official_text_read",
+        "source_ids": [
+          "efta-text",
+          "fedlex-status"
+        ]
+      }
+    ],
+    "discovered_via": "Singapore treaty-series screen; located through the EFTA Singapore page, the Fedlex treaty status table and the Singapore MTI release on entry into force.",
+    "search_dates": [
+      "2026-11-29"
+    ]
+  },
+  "related": [
+    {
+      "id": "depa-2020",
+      "note": "A digital-economy agreement with a dedicated AI article; different parties and subject matter.",
+      "relation": "related"
+    },
+    {
+      "id": "sadea-2020",
+      "note": "A bilateral digital-economy agreement with an AI article; different parties and subject matter.",
+      "relation": "related"
+    },
+    {
+      "id": "uksdea-2022",
+      "note": "A bilateral digital-economy agreement with an AI article; different parties and subject matter.",
+      "relation": "related"
+    },
+    {
+      "id": "ksdpa-2022",
+      "note": "A bilateral digital partnership agreement with an AI article; different parties and subject matter.",
+      "relation": "related"
+    },
+    {
+      "id": "eusdta-2025",
+      "note": "The EU–Singapore digital trade agreement signed in the same cycle; it contains an AI cooperation reference but no dedicated AI article.",
+      "relation": "related"
+    }
+  ],
+  "relevance": {
+    "ai_provisions": [
+      "Article 36-W — Artificial Intelligence: recognises that the use and adoption of AI technologies is increasingly important in a digital economy and offers social and economic benefits, while presenting challenges and risks. The Parties may cooperate on sharing AI-related initiatives, research and industry practices and governance; promoting responsible use and adoption; encouraging commercialisation and collaboration between researchers, academics and industry; and exploring joint AI projects and deployment or test-bedding initiatives.",
+      "Article 36-W(2): recognises the need for governance and policy frameworks and standards that promote interoperability and take into account relevant international principles, guidelines and standards, using risk-based approaches based on industry-led standards and risk-management best practices, and having regard to technological interoperability and technological neutrality."
+    ],
+    "excluded_scope": "Article 36-W uses cooperative and best-efforts language and contains no AI-specific prohibition, product requirement, market-access condition, enforcement mechanism or dedicated regulator.",
+    "reason": "A binding digital economy agreement in force for Norway and Singapore with a dedicated Artificial Intelligence article. The article is cooperative; the Agreement is not an AI-specific treaty."
+  },
+  "rights": {
+    "licence": "EFTA and Government of Singapore official text terms",
+    "note": "Official text published by EFTA. No copy is stored; reusers should consult the EFTA and Singapore government terms.",
+    "status": "public_official_text",
+    "url": "https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/singapore/EFTA-SG%20-%20Digital%20Economy%20Agreement.pdf"
+  },
+  "sources": [
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "efta-text",
+      "kind": "official_primary",
+      "language": "en",
+      "note": "Digital Economy Agreement between the EFTA States and the Republic of Singapore, done at Bern on 25 September 2025. Article 36-W is headed 'Artificial Intelligence'; Article 3 governs entry into force; the Agreement was done in one original in English. The official PDF was read through the web extraction service; direct repeated requests were rate-limited.",
+      "publisher": "European Free Trade Association",
+      "url": "https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/singapore/EFTA-SG%20-%20Digital%20Economy%20Agreement.pdf"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "fedlex-status",
+      "kind": "registry",
+      "note": "Swiss Federal Council Fedlex treaty 2025/0458: five signatures on 25 September 2025; Norway ratification 7 November 2025 and Singapore ratification 4 December 2025; both in force on 1 March 2026; Iceland, Liechtenstein and Switzerland have no ratification recorded.",
+      "publisher": "Fedlex, Swiss Federal Council",
+      "url": "https://www.fedlex.admin.ch/eli/treaty/2025/0458/en"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "efta-page",
+      "kind": "official_secondary",
+      "note": "EFTA Singapore page: the Digital Economy Agreement was signed on 25 September 2025 and entered into force on 1 March 2026 for Norway and Singapore; ratification by the other Parties is pending.",
+      "publisher": "European Free Trade Association",
+      "url": "https://www.efta.int/trade-relations/free-trade-network/singapore"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "mti-esdea",
+      "kind": "official_secondary",
+      "note": "Singapore Ministry of Trade and Industry release of 1 March 2026: the ESDEA entered into force for Singapore and Norway that day, following signature on 25 September 2025 in Switzerland.",
+      "publisher": "Ministry of Trade and Industry, Singapore",
+      "url": "https://www.mti.gov.sg/newsroom/the-european-free-trade-association---singapore-digital-economy-agreement-enters-into-force-for-singapore-and-norway"
+    }
+  ],
+  "status": "in_force",
+  "status_note": "In force for Norway and Singapore since 1 March 2026. Iceland, Liechtenstein and Switzerland signed on 25 September 2025 but have not ratified, so the Agreement is not in force for them. Article 36-W is a dedicated but cooperative AI article. Five signatories; two Parties in force.",
+  "title": {
+    "official": "Digital Economy Agreement between the EFTA States and the Republic of Singapore",
+    "short": "EFTA–Singapore Digital Economy Agreement (ESDEA)"
+  },
+  "verification": {
+    "checks": [
+      {
+        "check": "Signature, ratifications and entry into force checked against the Fedlex status table, the EFTA page and the Singapore MTI release.",
+        "date": "2026-11-29",
+        "result": "Signed at Bern on 25 September 2025; Norway ratified on 7 November 2025 and Singapore on 4 December 2025; in force for both on 1 March 2026. Iceland, Liechtenstein and Switzerland have not ratified."
+      },
+      {
+        "check": "Article 36-W (Artificial Intelligence) read in the official EFTA text.",
+        "date": "2026-11-29",
+        "result": "Dedicated AI article with cooperative language on sharing initiatives and research, responsible adoption, commercialisation, joint projects and test-bedding; governance frameworks and standards are to take account of international principles, risk-based approaches, industry-led standards and technological neutrality."
+      },
+      {
+        "check": "Entry-into-force clause checked in the official text.",
+        "date": "2026-11-29",
+        "result": "Article 3 requires ratification, acceptance or approval and entry into force on the first day of the third month after at least one EFTA State and Singapore deposit their instruments."
+      },
+      {
+        "check": "Party status checked for all five signatories.",
+        "date": "2026-11-29",
+        "result": "Five signatures; only Norway and Singapore have ratified and are in force. Iceland, Liechtenstein and Switzerland remain signatories with ratification pending."
+      },
+      {
+        "check": "Full-text availability checked.",
+        "date": "2026-11-29",
+        "result": "No full text was stored; the record is metadata-only and relies on the official EFTA text and the Fedlex, EFTA and Singapore status pages."
+      }
+    ],
+    "level": "metadata_verified",
+    "notes": "The official English text of Article 36-W and Article 3 was read. The Agreement was not acquired or read end-to-end."
+  }
+}
