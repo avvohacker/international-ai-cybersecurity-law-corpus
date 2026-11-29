@@ -1,0 +1,253 @@
+{
+  "binding_status": "binding",
+  "category": "agreement_ai_provisions",
+  "dates": {
+    "entered_into_force": "2022-02-02",
+    "notes": "Signed at Washington and Brasilia on 19 October 2020; entered into force on 2 February 2022. The Protocol amends the Agreement on Trade and Economic Cooperation of 19 March 2011 (TIAS 11-319). The State Department publishes it as TIAS 22-202.",
+    "signed": "2020-10-19",
+    "verified_on": "2026-11-29"
+  },
+  "domains": [
+    "ai"
+  ],
+  "gaps": [
+    "Metadata-only record: the official TIAS PDF was scanned full-text for AI terms and Annex I, Article 6 was read in context, but no full text, hash or citable units are stored and the 72-page text was not read end-to-end.",
+    "The AI obligation is a best-efforts clause ('shall endeavor') limited to customs risk management. It creates no AI-specific standard, certification, prohibition, liability rule, market-access condition or supervisory authority.",
+    "Implementation, procurement and actual use of machine learning or other AI in either Party's customs risk-management systems were not assessed.",
+    "The official TIAS PDF reproduces the English text and records that the English and Portuguese texts are equally authentic; the Portuguese text of Annex I, Article 6(7) was not separately read.",
+    "The Parties' internal approval and notification records were not separately acquired; the entry-into-force date is the one recorded by the State Department.",
+    "The 2011 base Agreement is referenced but not separately catalogued."
+  ],
+  "id": "us-brazil-trade-protocol-2022",
+  "instrument_type": "protocol",
+  "issuer": [
+    {
+      "name": "Government of the United States of America",
+      "role": "co_issuer"
+    },
+    {
+      "name": "Government of the Federative Republic of Brazil",
+      "role": "co_issuer"
+    }
+  ],
+  "languages": {
+    "authentic": [
+      "en",
+      "pt"
+    ],
+    "note": "The Protocol is signed in duplicate in English and Portuguese, both texts equally authentic. The English text of Annex I, Article 6(7) was read; the Portuguese text was not separately acquired or checked.",
+    "translations": []
+  },
+  "legal_nature": {
+    "qualification": "treaty",
+    "rationale": "A protocol to a 2011 bilateral trade and economic cooperation agreement. Article 5 of the Protocol provides for entry into force after each Party notifies completion of its internal procedures, and the State Department records entry into force on 2 February 2022. The instrument is binding on the two Parties.",
+    "source_ids": [
+      "state-tias-page",
+      "state-tias-pdf"
+    ]
+  },
+  "parties": {
+    "act": "treaty_signature",
+    "as_of": "2026-11-29",
+    "counts": {
+      "parties": {
+        "basis": "verified_total",
+        "note": "Two Parties: the United States of America and the Federative Republic of Brazil.",
+        "source_ids": [
+          "state-tias-page",
+          "state-tias-pdf"
+        ],
+        "total": 2,
+        "verified": 2
+      }
+    },
+    "declarations": [],
+    "entries": [
+      {
+        "entry_into_force": "2022-02-02",
+        "notes": [
+          "Signed at Washington and Brasilia on 19 October 2020. The State Department records entry into force on 2 February 2022."
+        ],
+        "party": "United States of America",
+        "role": "party",
+        "signature": "2020-10-19"
+      },
+      {
+        "entry_into_force": "2022-02-02",
+        "notes": [
+          "Signed at Washington and Brasilia on 19 October 2020. The State Department records entry into force on 2 February 2022."
+        ],
+        "party": "Brazil",
+        "role": "party",
+        "signature": "2020-10-19"
+      }
+    ],
+    "notifications": [],
+    "objections": [],
+    "reservations": [],
+    "source_ids": [
+      "state-tias-page",
+      "state-tias-pdf"
+    ],
+    "summary": "Two Parties. The Protocol was signed at Washington and Brasilia on 19 October 2020 and entered into force on 2 February 2022 after the Parties notified completion of their internal procedures.",
+    "unknowns": [
+      "The dates of the two internal-procedure notifications are not published on the TIAS page and were not separately verified.",
+      "No depositary register is published for this bilateral protocol; the State Department TIAS page is the operative official status record."
+    ],
+    "withdrawals": []
+  },
+  "provenance": {
+    "assertions": [
+      {
+        "date": "2026-11-29",
+        "field": "title",
+        "locator": "TIAS 22-202 cover page and Protocol title, official PDF p. 3.",
+        "method": "official_text_read",
+        "source_ids": [
+          "state-tias-pdf"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "dates",
+        "locator": "TIAS item page: 'Signed at Washington and Brasilia October 19, 2020; entered into force February 2, 2022'; PDF cover page.",
+        "method": "official_page_read",
+        "source_ids": [
+          "state-tias-page",
+          "state-tias-pdf"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "parties",
+        "locator": "TIAS item page and Protocol signature block: United States of America and Federative Republic of Brazil.",
+        "method": "official_page_read",
+        "source_ids": [
+          "state-tias-page",
+          "state-tias-pdf"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "legal_nature",
+        "locator": "Protocol Article 5 (Entry into Force, Amendment, and Termination); TIAS entry-into-force date.",
+        "method": "official_text_read",
+        "source_ids": [
+          "state-tias-pdf"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "provisions",
+        "locator": "Annex I (Trade Facilitation and Customs Administration), Article 6(7), official PDF p. 10.",
+        "method": "official_text_read",
+        "source_ids": [
+          "state-tias-pdf"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "counts",
+        "locator": "TIAS item page and signature block: two Parties.",
+        "method": "official_page_read",
+        "source_ids": [
+          "state-tias-page",
+          "state-tias-pdf"
+        ]
+      }
+    ],
+    "discovered_via": "Full-text scan of the official U.S. Treaties and Other International Acts Series index for 1981–2026, searching the official TIAS PDFs for artificial intelligence, machine learning, algorithm, autonomous, digital economy and emerging technology.",
+    "search_dates": [
+      "2026-11-29"
+    ]
+  },
+  "related": [
+    {
+      "id": "us-ecuador-trade-protocol-2021",
+      "note": "The parallel U.S. protocol with Ecuador uses the same Annex I, Article 6(7) formula for customs risk management.",
+      "relation": "counterpart"
+    },
+    {
+      "id": "depa-2020",
+      "note": "Another trade agreement with an express AI provision; DEPA addresses AI governance cooperation, while this Protocol addresses AI use in customs risk management.",
+      "relation": "related"
+    }
+  ],
+  "relevance": {
+    "ai_provisions": [
+      "Annex I (Trade Facilitation and Customs Administration), Article 6(7): each Party shall endeavor to employ appropriate emerging technology, such as machine learning and other artificial intelligence technologies, to improve the efficiency of its customs administration risk-management systems; the Parties are encouraged to share information on these technologies and their use in risk management.",
+      "Annex I, Article 6(4)–(5): each Party shall use electronic risk-management systems in accordance with best practices and apply data-analytics methodologies within its risk-management systems for customs control."
+    ],
+    "excluded_scope": "The AI reference is confined to customs risk management. The Protocol does not create an AI-specific regulatory standard, conformity assessment, prohibition, liability rule, market-access condition, dedicated AI chapter or supervisory authority; the AI obligation is framed as best efforts ('shall endeavor').",
+    "reason": "A binding bilateral trade protocol in force whose Annex I, Article 6(7) expressly names machine learning and other artificial intelligence technologies as tools for customs risk management. It is catalogued as an agreement with AI provisions, not as an AI-specific treaty.",
+    "source_ids": [
+      "state-tias-page",
+      "state-tias-pdf"
+    ]
+  },
+  "rights": {
+    "licence": "U.S. Government work; public domain in the United States",
+    "note": "Official State Department TIAS page and PDF. The record links to the official sources and stores no copy.",
+    "status": "public_official_text",
+    "url": "https://www.state.gov/brazil-22-202"
+  },
+  "sources": [
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "state-tias-page",
+      "kind": "official_primary",
+      "language": "en",
+      "note": "Official TIAS item page: title, signature at Washington and Brasilia on 19 October 2020, entry into force on 2 February 2022, and amendment of the 19 March 2011 Agreement (TIAS 11-319).",
+      "publisher": "United States Department of State, Office of Treaty Affairs",
+      "url": "https://www.state.gov/brazil-22-202"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "state-tias-pdf",
+      "kind": "official_primary",
+      "language": "en",
+      "note": "Official TIAS 22-202 PDF, 72 pages. Annex I, Article 6(7) is at PDF p. 10 and contains the only occurrence of 'artificial intelligence' and of 'machine learning' in the English text. The signature clause on PDF p. 5 records that the English and Portuguese texts are equally authentic.",
+      "publisher": "United States Department of State, Office of Treaty Affairs",
+      "url": "https://www.state.gov/wp-content/uploads/2023/08/22-202-Brazil-Trade-and-Investment-TIFA-Protocol-10.19.2020.pdf"
+    }
+  ],
+  "status": "in_force",
+  "status_note": "Signed at Washington and Brasilia on 19 October 2020 and in force on 2 February 2022, according to the State Department TIAS record. It is a binding bilateral protocol amending the 2011 U.S.–Brazil Agreement on Trade and Economic Cooperation.",
+  "title": {
+    "official": "Protocol to the Agreement on Trade and Economic Cooperation between the Government of the United States of America and the Government of the Federative Republic of Brazil Relating to Trade Rules and Transparency",
+    "short": "U.S.–Brazil Trade Protocol (2022)"
+  },
+  "verification": {
+    "checks": [
+      {
+        "check": "Official TIAS item page read.",
+        "date": "2026-11-29",
+        "result": "Records signature at Washington and Brasilia on 19 October 2020, entry into force on 2 February 2022, and amendment of the 19 March 2011 Agreement (TIAS 11-319)."
+      },
+      {
+        "check": "Official TIAS PDF scanned full-text for AI terms.",
+        "date": "2026-11-29",
+        "result": "One occurrence of 'artificial intelligence' and one of 'machine learning', both in Annex I, Article 6(7) at PDF p. 10; no occurrence of 'algorithm', 'autonomous', 'digital economy' or 'emerging technology' elsewhere in the English text."
+      },
+      {
+        "check": "AI provision read in context.",
+        "date": "2026-11-29",
+        "result": "Article 6(7) provides: 'Each Party shall endeavor to employ appropriate emerging technology, such as machine learning and other artificial intelligence technologies, to improve the efficiency of its customs administration risk management systems. The Parties are encouraged to share information on these technologies and their use in risk management.'"
+      },
+      {
+        "check": "Authentic-language clause checked.",
+        "date": "2026-11-29",
+        "result": "The signature clause on PDF p. 5 records that the Protocol was signed in duplicate in the English and Portuguese languages, both texts equally authentic. Only the English text was read."
+      },
+      {
+        "check": "Scope and obligation checked.",
+        "date": "2026-11-29",
+        "result": "The AI reference is a best-efforts customs risk-management clause. The Protocol creates no AI-specific standard, prohibition, liability rule, market-access condition, dedicated AI chapter or supervisory authority."
+      }
+    ],
+    "level": "metadata_verified",
+    "notes": "Metadata-only: the official TIAS PDF was scanned full-text for AI terms and Annex I, Article 6 was read in context; the full 72-page text was not read end-to-end, segmented or stored."
+  }
+}
