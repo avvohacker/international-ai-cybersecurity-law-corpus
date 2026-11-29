@@ -622,5 +622,31 @@
     "searched_on": "2026-11-27",
     "evidence": "Official Matsne record (document 30-80, International Treaty and Agreement of Georgia, activating date 3 July 2026); official English text appendix; Georgian Ministry of Economy report of 3 July 2026; President of Uzbekistan report of 3 July 2026.",
     "gaps": "AI provisions are cooperative and programmatic, not a dedicated AI regime; the signed originals and the Georgian and Uzbek texts were not acquired; bilateral agreement, not mapped."
+  },
+  {
+    "id": "us-china-cyber-2015",
+    "title": "U.S.–China common understanding on cybersecurity (2015)",
+    "issuer": "Governments of the United States of America and the People's Republic of China",
+    "decision": "included",
+    "instrument_id": "us-china-cyber-2015",
+    "reason": "Official White House fact sheet of 25 September 2015 and the Obama–Xi joint press conference remarks read. The Cybersecurity section records a bilateral political commitment on cyber-enabled theft of intellectual property, cybercrime cooperation, cyber norms and a high-level joint dialogue. It is not a treaty or an MOU, has no signature or depositary, and is catalogued as a non-binding cyber instrument.",
+    "candidate_type": "joint_statement",
+    "official_url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/fact-sheet-president-xi-jinpings-state-visit-united-states",
+    "searched_on": "2026-11-29",
+    "evidence": "White House fact sheet, 25 September 2015, section 'Strengthening Bilateral Relations — Cybersecurity'; archived joint press conference remarks by President Obama and President Xi Jinping.",
+    "gaps": "No standalone signed text or Chinese official publication read; implementation after 2015 not verified; no AI provisions."
+  },
+  {
+    "id": "canada-uk-tca-2021",
+    "title": "Canada–UK Trade Continuity Agreement (Canada–UK TCA)",
+    "issuer": "Governments of Canada and the United Kingdom of Great Britain and Northern Ireland",
+    "decision": "excluded",
+    "reason": "The TCA incorporates CETA by reference. CETA Chapter 16 (Electronic Commerce), read in the official Canadian text, contains no artificial intelligence, emerging-technology or AI-specific digital-trade provision. TCA Annexes A and B contain no reference to Chapter 16, electronic commerce, digital trade or artificial intelligence. No express AI provision was located in the incorporated e-commerce chapter.",
+    "candidate_type": "agreement",
+    "official_url": "https://www.treaty-accord.gc.ca/text-texte.aspx?id=105700&lcid=1033",
+    "searched_on": "2026-11-29",
+    "evidence": "Canada Treaty Series E105700, TCA Article I and Annexes A/B; CETA Chapter 16 official text published by the Government of Canada.",
+    "gaps": "Only the incorporated e-commerce chapter and the TCA's own modifications were read. The remaining CETA chapters were not keyword-checked end-to-end for incidental AI references.",
+    "instrument_id": null
   }
 ]

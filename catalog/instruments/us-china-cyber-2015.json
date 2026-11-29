@@ -1,0 +1,241 @@
+{
+  "binding_status": "non_binding",
+  "category": "non_binding_instrument",
+  "dates": {
+    "notes": "Announced in the White House fact sheet of 25 September 2015, during President Xi Jinping's state visit of 24–25 September 2015. No signature, ratification, depositary or entry-into-force clause was published. The fact sheet is a U.S. official record of a common understanding reached by the two heads of state; no standalone signed instrument was located.",
+    "published": "2015-09-25",
+    "verified_on": "2026-11-29"
+  },
+  "domains": [
+    "cyber"
+  ],
+  "gaps": [
+    "No standalone signed text, treaty clause, depositary, ratification or entry-into-force provision was published; the commitments are recorded in a White House fact sheet.",
+    "The fact sheet covers many areas of the state visit; only the Cybersecurity section was analysed.",
+    "The Chinese government's own publication of the understanding was not read; the record relies on the U.S. official record and President Obama's and President Xi's remarks at the joint press conference.",
+    "The understanding contains no verification, monitoring, reporting, sanction or dispute-settlement mechanism.",
+    "Implementation after 2015 was not verified, and no later official review of the commitments was located in this pass.",
+    "The text does not address artificial intelligence or AI-enabled cyber operations."
+  ],
+  "id": "us-china-cyber-2015",
+  "instrument_type": "joint_statement",
+  "issuer": [
+    {
+      "name": "Government of the United States of America",
+      "role": "co_issuer",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/fact-sheet-president-xi-jinpings-state-visit-united-states"
+    },
+    {
+      "name": "Government of the People's Republic of China",
+      "role": "co_issuer"
+    }
+  ],
+  "languages": {
+    "authentic": [
+      "en"
+    ],
+    "note": "The official U.S. fact sheet and remarks are in English. The instrument has no authentic-language clause because it is not a treaty; a Chinese official version was not read.",
+    "translations": []
+  },
+  "legal_nature": {
+    "qualification": "political_act",
+    "rationale": "A common understanding announced by the two heads of state in a White House fact sheet and at a joint press conference. It contains no signature, ratification, depositary, entry-into-force, monitoring or enforcement clause, so it is a political commitment, not a treaty or an MOU.",
+    "source_ids": [
+      "whitehouse-factsheet-2015",
+      "whitehouse-remarks-2015"
+    ]
+  },
+  "parties": {
+    "act": "collective_issue",
+    "as_of": "2015-09-25",
+    "counts": {
+      "parties": {
+        "basis": "verified_total",
+        "note": "The United States and China, as announced by both heads of state. There is no signature block, so this is a count of the two participating governments, not of individual signatories.",
+        "source_ids": [
+          "whitehouse-factsheet-2015",
+          "whitehouse-remarks-2015"
+        ],
+        "total": 2,
+        "verified": 2
+      },
+      "ratifications": {
+        "basis": "not_applicable",
+        "total": null,
+        "verified": 0
+      },
+      "signatures": {
+        "basis": "not_applicable",
+        "total": null,
+        "verified": 0
+      }
+    },
+    "declarations": [],
+    "entries": [
+      {
+        "notes": [
+          "Announced by President Barack Obama and President Xi Jinping; no individual signature is recorded."
+        ],
+        "party": "United States of America",
+        "role": "party"
+      },
+      {
+        "notes": [
+          "Announced by President Barack Obama and President Xi Jinping; no individual signature is recorded."
+        ],
+        "party": "China",
+        "role": "party"
+      }
+    ],
+    "notifications": [],
+    "objections": [],
+    "reservations": [],
+    "source_ids": [
+      "whitehouse-factsheet-2015",
+      "whitehouse-remarks-2015"
+    ],
+    "summary": "Two governments, the United States and China. The understanding was announced collectively by the two heads of state; no signature, ratification or depositary act is recorded.",
+    "unknowns": [
+      "No signature block or standalone instrument is published.",
+      "No depositary, ratification or withdrawal procedure is recorded.",
+      "The Chinese official publication of the understanding was not read."
+    ],
+    "withdrawals": []
+  },
+  "provenance": {
+    "assertions": [
+      {
+        "date": "2026-11-29",
+        "field": "title",
+        "locator": "White House fact sheet, 25 September 2015, section 'Strengthening Bilateral Relations — Cybersecurity'.",
+        "method": "official_page_read",
+        "source_ids": [
+          "whitehouse-factsheet-2015"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "dates",
+        "locator": "White House fact sheet, header 'September 25, 2015' and opening paragraph on the 24–25 September state visit.",
+        "method": "official_page_read",
+        "source_ids": [
+          "whitehouse-factsheet-2015"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "parties",
+        "locator": "White House fact sheet, Cybersecurity section: 'The United States and China agree'; joint press conference remarks by President Obama and President Xi.",
+        "method": "official_page_read",
+        "source_ids": [
+          "whitehouse-factsheet-2015",
+          "whitehouse-remarks-2015"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "legal_nature",
+        "locator": "White House fact sheet, Cybersecurity section; no signature, ratification, depositary or entry-into-force clause.",
+        "method": "official_text_read",
+        "source_ids": [
+          "whitehouse-factsheet-2015"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "provisions",
+        "locator": "White House fact sheet, Cybersecurity section: timely responses, cooperation on cybercrime investigations, no cyber-enabled theft of intellectual property, norms experts group, high-level joint dialogue and hotline.",
+        "method": "official_text_read",
+        "source_ids": [
+          "whitehouse-factsheet-2015"
+        ]
+      }
+    ],
+    "discovered_via": "Check of bilateral cyber cooperation channels after the 2015 U.S.–China understanding was raised as a possible omission; official White House archived fact sheet and joint press conference located.",
+    "search_dates": [
+      "2026-11-29"
+    ]
+  },
+  "related": [
+    {
+      "id": "paris-call-cyberspace-2018",
+      "note": "Both are non-binding cyber commitments; the Paris Call is multistakeholder and open to endorsement, while the 2015 understanding is a bilateral political commitment by two governments.",
+      "relation": "related"
+    },
+    {
+      "id": "un-cybercrime-convention-2024",
+      "note": "The 2015 understanding provides for cooperation on cybercrime investigations and a bilateral dialogue; it does not create the legal basis of the UN Convention.",
+      "relation": "related"
+    }
+  ],
+  "relevance": {
+    "cyber_provisions": [
+      "Timely responses to requests for information and assistance concerning malicious cyber activities, and cooperation, consistent with national laws and international obligations, with requests to investigate cybercrimes, collect electronic evidence and mitigate malicious cyber activity emanating from either territory.",
+      "Neither government will conduct or knowingly support cyber-enabled theft of intellectual property, including trade secrets or other confidential business information, with the intent of providing competitive advantages to companies or commercial sectors.",
+      "Both sides commit to identify and promote appropriate norms of State behaviour in cyberspace and to create a senior experts group, welcoming the July 2015 UN Group of Governmental Experts report.",
+      "Establishment of a high-level joint dialogue mechanism on fighting cybercrime and related issues, co-chaired by the U.S. Secretary of Homeland Security and the Attorney General, with a hotline and twice-yearly meetings after the first meeting by the end of 2015."
+    ],
+    "excluded_scope": "A non-binding bilateral political commitment. It creates no treaty obligation, signature, ratification, depositary, verification, sanction or dispute settlement, and it does not address artificial intelligence.",
+    "reason": "The 2015 U.S.–China cybersecurity common understanding is a bilateral political commitment on cyber-enabled theft of intellectual property, cybercrime cooperation, norms and a high-level dialogue. It was missing from the cyber layer's bilateral cooperation channels and is catalogued as a non-binding instrument, not as a treaty."
+  },
+  "rights": {
+    "licence": "U.S. Government work; public domain in the United States",
+    "note": "Official White House archived fact sheet and remarks. The record links to the official pages and stores no copy.",
+    "status": "public_official_text",
+    "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/fact-sheet-president-xi-jinpings-state-visit-united-states"
+  },
+  "sources": [
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "whitehouse-factsheet-2015",
+      "kind": "official_primary",
+      "language": "en",
+      "note": "Archived official White House fact sheet of 25 September 2015. The Cybersecurity section records the common understanding on timely responses, cybercrime cooperation, cyber-enabled theft of intellectual property, norms, the senior experts group and the high-level joint dialogue.",
+      "publisher": "The White House, Office of the Press Secretary",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/fact-sheet-president-xi-jinpings-state-visit-united-states"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "whitehouse-remarks-2015",
+      "kind": "official_primary",
+      "language": "en",
+      "note": "Archived official remarks by President Obama and President Xi Jinping at the joint press conference of 25 September 2015. President Obama announces the common understanding that neither government will conduct or knowingly support cyber-enabled theft of intellectual property for commercial advantage; President Xi confirms the two governments will not engage in or knowingly support online theft of intellectual property.",
+      "publisher": "The White House, Office of the Press Secretary",
+      "url": "https://obamawhitehouse.archives.gov/the-press-office/2015/09/25/remarks-president-obama-and-president-xi-peoples-republic-china-joint"
+    }
+  ],
+  "status": "adopted",
+  "status_note": "Announced as a common understanding on 25 September 2015 during the U.S.–China state visit. It is a political commitment, not a treaty: no signature, ratification, depositary or entry-into-force clause was published. The commitments cover cyber-enabled theft of intellectual property, cybercrime cooperation, cyber norms and a high-level joint dialogue.",
+  "title": {
+    "official": "Fact Sheet: President Xi Jinping's State Visit to the United States — Cybersecurity common understanding",
+    "short": "U.S.–China 2015 Cyber Agreement"
+  },
+  "verification": {
+    "checks": [
+      {
+        "check": "Official White House fact sheet opened and the Cybersecurity section read.",
+        "date": "2026-11-29",
+        "result": "The section records four commitments: timely responses and cybercrime cooperation; no cyber-enabled theft of intellectual property for commercial advantage; promotion of cyber norms and a senior experts group; and a high-level joint dialogue with a hotline and twice-yearly meetings."
+      },
+      {
+        "check": "Joint press conference remarks checked for the status and attribution of the understanding.",
+        "date": "2026-11-29",
+        "result": "President Obama announces the common understanding; President Xi confirms the two governments will not engage in or knowingly support online theft of intellectual property. No signature or treaty ceremony is recorded."
+      },
+      {
+        "check": "Legal nature checked.",
+        "date": "2026-11-29",
+        "result": "Political commitment announced in a fact sheet, with no treaty clause, signature, ratification, depositary, entry-into-force, monitoring or dispute-settlement provision."
+      },
+      {
+        "check": "Scope checked for artificial intelligence.",
+        "date": "2026-11-29",
+        "result": "The Cybersecurity section does not mention artificial intelligence or AI-enabled cyber operations."
+      }
+    ],
+    "level": "metadata_verified",
+    "notes": "The official U.S. fact sheet and remarks were read; no standalone treaty text or Chinese official publication was acquired. The record is metadata-only."
+  }
+}
