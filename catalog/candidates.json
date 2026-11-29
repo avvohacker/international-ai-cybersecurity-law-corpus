@@ -648,5 +648,44 @@
     "evidence": "Canada Treaty Series E105700, TCA Article I and Annexes A/B; CETA Chapter 16 official text published by the Government of Canada.",
     "gaps": "Only the incorporated e-commerce chapter and the TCA's own modifications were read. The remaining CETA chapters were not keyword-checked end-to-end for incidental AI references.",
     "instrument_id": null
+  },
+  {
+    "id": "korea-philippines-fta-implementation-2024",
+    "title": "Korea–Philippines Free Trade Agreement, Chapter 7 implementing arrangement (2024)",
+    "issuer": "Governments of the Republic of Korea and the Republic of the Philippines",
+    "decision": "included",
+    "instrument_id": "korea-philippines-fta-implementation-2024",
+    "reason": "Official state treaty database record and the official Korean and English texts read. The Arrangement implements Chapter 7 of the Korea–Philippines Free Trade Agreement, is in force with the Agreement on 31 December 2024, and Article 4(2)(a)(i) expressly names artificial intelligence among the new technologies whose adoption may be promoted. It is catalogued as a binding agreement with AI provisions, not as an AI-specific treaty.",
+    "candidate_type": "agreement",
+    "official_url": "https://www.law.go.kr/LSW/trtyInfoP.do?trtySeq=17329",
+    "searched_on": "2026-11-29",
+    "evidence": "State treaty database record: Treaty No. 2596, signed at Jakarta on 7 September 2023, promulgated 26 December 2024, in force 31 December 2024; official English text Article 4(2)(a)(i) and Article 13(1); official Korean text.",
+    "gaps": "No full text was stored; AI is one of several technologies in an indicative activity; the preamble states that the Arrangement creates no additional legal rights or obligations beyond the Free Trade Agreement."
+  },
+  {
+    "id": "korea-un-undrr-2026",
+    "title": "Korea–United Nations UNDRR Office and Global Education and Training Institute agreement (2026)",
+    "issuer": "Government of the Republic of Korea and the United Nations",
+    "decision": "included",
+    "instrument_id": "korea-un-undrr-2026",
+    "reason": "Official state treaty database record and the official English text read. The Agreement establishes the UNDRR Office for Northeast Asia and the Global Education and Training Institute for Disaster Risk Reduction, is in force from 13 May 2026, and Article 4(2)(d) expressly includes the application of artificial intelligence for disaster risk reduction and resilience building among the Institute's functions. It is catalogued as a binding agreement with AI provisions, not as an AI-specific treaty.",
+    "candidate_type": "agreement",
+    "official_url": "https://www.law.go.kr/LSW/trtyInfoP.do?trtySeq=18003",
+    "searched_on": "2026-11-29",
+    "evidence": "State treaty database record: Treaty No. 2630, signed at Geneva on 11 May 2026, promulgated 21 May 2026, in force 13 May 2026; official English text Article 4(2)(d) and Article 23(2).",
+    "gaps": "No full text was stored; AI is one element of one of the Institute's functions; the Agreement is a headquarters and status agreement, not an AI-specific instrument."
+  },
+  {
+    "id": "korea-us-nuclear-safety-1995",
+    "title": "Korea–United States nuclear safety regulatory information exchange arrangement (1995)",
+    "issuer": "Ministry of Science and Technology of the Republic of Korea and the United States Nuclear Regulatory Commission",
+    "decision": "excluded",
+    "reason": "The official Korean and English texts contain a single AI reference in Addendum B, under 'Development of Probabilistic Safety Assessment (PSA) Technologies': 'Application of artificial intelligence (AI) technologies to nuclear accident recovery procedures'. It is one research bullet in a technical information-exchange arrangement, not an AI-specific cooperation provision or AI governance obligation. The Arrangement entered into force on signature on 5 June 1995 for a five-year term and could be extended; no current extension or status after the initial term was verified.",
+    "candidate_type": "agreement",
+    "official_url": "https://www.law.go.kr/LSW/trtyInfoP.do?trtySeq=14831",
+    "searched_on": "2026-11-29",
+    "evidence": "State treaty database record: Treaty No. 1995-274, signed at Rockville, Maryland on 5 June 1995, in force on signature; official English text Addendum B, section 2; Article IV on duration and extension.",
+    "gaps": "The AI reference is a technical research line, not a cooperation or governance provision; the Arrangement's status after the initial five-year term was not verified; it is an agency-level arrangement and is not catalogued.",
+    "instrument_id": null
   }
 ]

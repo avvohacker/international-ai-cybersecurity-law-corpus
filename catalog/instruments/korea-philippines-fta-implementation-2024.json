@@ -1,0 +1,248 @@
+{
+  "binding_status": "binding",
+  "category": "agreement_ai_provisions",
+  "dates": {
+    "entered_into_force": "2024-12-31",
+    "notes": "Signed at Jakarta on 7 September 2023. Article 13(1) provides that the Arrangement enters into force on the same date as the Korea–Philippines Free Trade Agreement; the official database records entry into force on 31 December 2024. It was promulgated as Treaty No. 2596 on 26 December 2024.",
+    "signed": "2023-09-07",
+    "verified_on": "2026-11-29"
+  },
+  "domains": [
+    "ai"
+  ],
+  "gaps": [
+    "No full text was stored: the official Korean and English texts were read in the state treaty database, so the record is metadata-only.",
+    "Artificial intelligence appears only in Article 4(2)(a)(i), as one of several new technologies in an indicative activity on innovation ecosystems; there is no dedicated AI article, AI-specific obligation or AI governance mechanism.",
+    "The preamble states that the Arrangement creates no additional legal rights or obligations beyond the Free Trade Agreement; the AI activity is programmatic and does not itself create an AI-specific standard or prohibition.",
+    "No meeting, work programme, project or funding decision of the Economic and Technical Cooperation Committee under the Arrangement was verified.",
+    "The Arrangement is bilateral and records no accession procedure or third party."
+  ],
+  "id": "korea-philippines-fta-implementation-2024",
+  "instrument_type": "agreement",
+  "issuer": [
+    {
+      "name": "Government of the Republic of Korea and Government of the Republic of the Philippines",
+      "role": "co_issuer"
+    }
+  ],
+  "languages": {
+    "authentic": [
+      "ko",
+      "en"
+    ],
+    "note": "The final clause records that the Arrangement was done at Jakarta on 7 September 2023 in two copies each in Korean and English. The official database publishes both texts; no express equal-authenticity formula was located in the provisions read.",
+    "translations": []
+  },
+  "legal_nature": {
+    "qualification": "treaty",
+    "rationale": "An international implementing arrangement under Chapter 7 of the Korea–Philippines Free Trade Agreement, signed by the two Governments and in force on the same date as the Free Trade Agreement. Its preamble states that it creates no additional legal rights or obligations beyond the Agreement. The AI reference is one indicative cooperation activity, not a separate AI regime.",
+    "source_ids": [
+      "law-trty-page",
+      "law-trty-text-en",
+      "law-trty-text-ko"
+    ]
+  },
+  "parties": {
+    "act": "treaty_signature",
+    "as_of": "2026-11-29",
+    "counts": {
+      "accessions": {
+        "basis": "not_applicable",
+        "note": "Bilateral implementing arrangement; no accession procedure or third-party accession is recorded.",
+        "total": null,
+        "verified": 0
+      },
+      "parties": {
+        "basis": "verified_total",
+        "source_ids": [
+          "law-trty-page",
+          "law-trty-text-en"
+        ],
+        "total": 2,
+        "verified": 2
+      },
+      "ratifications": {
+        "basis": "not_applicable",
+        "note": "The Arrangement enters into force on the same date as the Free Trade Agreement; no separate ratification tally is maintained.",
+        "total": null,
+        "verified": 0
+      },
+      "signatures": {
+        "basis": "verified_total",
+        "source_ids": [
+          "law-trty-text-en",
+          "law-trty-text-ko"
+        ],
+        "total": 2,
+        "verified": 2
+      }
+    },
+    "declarations": [],
+    "entries": [
+      {
+        "entry_into_force": "2024-12-31",
+        "notes": [],
+        "party": "Republic of Korea",
+        "role": "signatory",
+        "signature": "2023-09-07"
+      },
+      {
+        "entry_into_force": "2024-12-31",
+        "notes": [],
+        "party": "Philippines",
+        "role": "signatory",
+        "signature": "2023-09-07"
+      }
+    ],
+    "notifications": [],
+    "objections": [],
+    "reservations": [],
+    "source_ids": [
+      "law-trty-page",
+      "law-trty-text-en",
+      "law-trty-text-ko"
+    ],
+    "summary": "Two Parties: the Republic of Korea and the Philippines. Signed at Jakarta on 7 September 2023 and in force on 31 December 2024, the same date as the Free Trade Agreement; no accession procedure is recorded.",
+    "unknowns": [
+      "No committee decision, work programme or project under the Arrangement was verified.",
+      "No express equal-authenticity clause for the Korean and English texts was located in the provisions read."
+    ],
+    "withdrawals": []
+  },
+  "provenance": {
+    "assertions": [
+      {
+        "date": "2026-11-29",
+        "field": "status",
+        "locator": "State treaty database record: signed at Jakarta on 7 September 2023; Treaty No. 2596, promulgated 26 December 2024; entry into force 31 December 2024; Article 13(1) of the English text",
+        "method": "registry_read",
+        "source_ids": [
+          "law-trty-page",
+          "law-trty-text-en"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "parties",
+        "locator": "Record and English text: Government of the Republic of Korea and Government of the Republic of the Philippines",
+        "method": "official_text_read",
+        "source_ids": [
+          "law-trty-page",
+          "law-trty-text-en"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "provisions",
+        "locator": "Article 4(2)(a)(i) (Innovation Ecosystem, indicative activities)",
+        "method": "official_text_read",
+        "source_ids": [
+          "law-trty-text-en",
+          "law-trty-text-ko"
+        ]
+      },
+      {
+        "date": "2026-11-29",
+        "field": "legal_nature",
+        "locator": "Preamble (no additional legal rights or obligations) and Article 13 (entry into force and termination)",
+        "method": "official_text_read",
+        "source_ids": [
+          "law-trty-text-en",
+          "law-trty-text-ko"
+        ]
+      }
+    ],
+    "discovered_via": "Korean treaty-series screen; official law.go.kr full-text search for 인공지능 and artificial intelligence on 29 November 2026.",
+    "search_dates": [
+      "2026-11-29"
+    ]
+  },
+  "related": [
+    {
+      "id": "depa-2020",
+      "note": "A digital-economy agreement with a dedicated AI article; different parties and subject matter.",
+      "relation": "related"
+    },
+    {
+      "id": "ksdpa-2022",
+      "note": "The Korea–Singapore digital partnership agreement, which contains a dedicated AI article; different parties and subject matter.",
+      "relation": "related"
+    }
+  ],
+  "relevance": {
+    "ai_provisions": [
+      "Article 4(2)(a)(i): the indicative activities include the promotion of the adoption of new technologies by industries and MSMEs which may relate to artificial intelligence, robotics, internet-of-things, smart manufacturing, data analytics, and business models in the priority sectors."
+    ],
+    "excluded_scope": "Artificial intelligence is one of several technologies in an indicative activity. The Arrangement creates no additional legal rights or obligations beyond the Free Trade Agreement, and no AI-specific prohibition, standard, market-access condition, enforcement mechanism or dedicated regulator was located.",
+    "reason": "A binding bilateral implementing arrangement in force with an express AI reference in its innovation-cooperation activity. The reference is programmatic and does not create an AI-specific regime; the Arrangement is not an AI-specific treaty."
+  },
+  "rights": {
+    "licence": "Government of the Republic of Korea official text; 국가법령정보센터 terms",
+    "note": "Official Korean and English texts published in the state treaty database. No copy is stored; reusers should consult the official database's legal notice.",
+    "status": "public_official_text",
+    "url": "https://www.law.go.kr/LSW/trtyInfoP.do?trtySeq=17329"
+  },
+  "sources": [
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "law-trty-page",
+      "kind": "registry",
+      "note": "Official state treaty database record: title, Treaty No. 2596, signature at Jakarta on 7 September 2023, promulgation on 26 December 2024 and entry into force on 31 December 2024. The English heading on the page reads 'Republic of the Philippine'; the Korean title is used as the official title here.",
+      "publisher": "Ministry of Government Legislation, Republic of Korea (국가법령정보센터)",
+      "url": "https://www.law.go.kr/LSW/trtyInfoP.do?trtySeq=17329"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "law-trty-text-en",
+      "kind": "official_primary",
+      "language": "en",
+      "note": "Official English text: Article 4(2)(a)(i) expressly names artificial intelligence; Article 13(1) provides entry into force on the same date as the Free Trade Agreement; the preamble states that the Arrangement creates no additional legal rights or obligations.",
+      "publisher": "Ministry of Government Legislation, Republic of Korea (국가법령정보센터)",
+      "url": "https://www.law.go.kr/LSW/trtyInfoR.do?trtySeq=17329&chrClsCd=010203"
+    },
+    {
+      "accessed": "2026-11-29",
+      "http_status": 200,
+      "id": "law-trty-text-ko",
+      "kind": "official_primary",
+      "language": "ko",
+      "note": "Official Korean text of the same Arrangement, read for the AI activity and the final clause recording signature at Jakarta on 7 September 2023 in Korean and English, two copies each.",
+      "publisher": "Ministry of Government Legislation, Republic of Korea (국가법령정보센터)",
+      "url": "https://www.law.go.kr/LSW/trtyInfoR.do?trtySeq=17329&chrClsCd=010202"
+    }
+  ],
+  "status": "in_force",
+  "status_note": "In force between the Republic of Korea and the Philippines since 31 December 2024. Article 4(2)(a)(i) names artificial intelligence in an indicative innovation-cooperation activity; the Arrangement states that it creates no additional legal rights or obligations beyond the Free Trade Agreement. Two Parties and no accessions.",
+  "title": {
+    "official": "대한민국 정부와 필리핀공화국 정부 간의 자유무역협정 제7장(경제 및 기술 협력)에 따른 경제 및 기술 협력을 위한 이행약정",
+    "short": "Korea–Philippines FTA Chapter 7 Implementing Arrangement"
+  },
+  "verification": {
+    "checks": [
+      {
+        "check": "Signature and entry-into-force dates checked on the official state treaty database record and in Article 13(1).",
+        "date": "2026-11-29",
+        "result": "Signed at Jakarta on 7 September 2023; Treaty No. 2596; entered into force on 31 December 2024, the same date as the Free Trade Agreement."
+      },
+      {
+        "check": "AI provision read in the official English and Korean texts.",
+        "date": "2026-11-29",
+        "result": "Article 4(2)(a)(i) lists artificial intelligence among new technologies whose adoption in priority sectors may be promoted; no dedicated AI article or AI-specific obligation was located."
+      },
+      {
+        "check": "Legal nature checked in the preamble and final provisions.",
+        "date": "2026-11-29",
+        "result": "The Arrangement implements Chapter 7 of the Free Trade Agreement and states that it creates no additional legal rights or obligations beyond the Agreement; it is in force and bilateral."
+      },
+      {
+        "check": "Full-text availability checked.",
+        "date": "2026-11-29",
+        "result": "No full text was stored; the record is metadata-only and relies on the official database record and the official Korean and English texts."
+      }
+    ],
+    "level": "metadata_verified",
+    "notes": "The official Korean and English texts were read for the AI activity, the preamble and Article 13. The Arrangement was not acquired or read end-to-end as a stored file."
+  }
+}
