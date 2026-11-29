@@ -125,7 +125,7 @@ class TestCatalogue(unittest.TestCase):
             self.assertTrue(domains, iid)
             self.assertLessEqual(set(domains), {"ai", "cyber"}, iid)
             self.assertEqual(len(domains), len(set(domains)), iid)
-        self.assertEqual(sum(1 for inst in instruments.values() if "ai" in inst["domains"]), 70)
+        self.assertEqual(sum(1 for inst in instruments.values() if "ai" in inst["domains"]), 72)
         self.assertEqual(sum(1 for inst in instruments.values() if "cyber" in inst["domains"]), 16)
 
     def test_budapest_record_is_cyber_domain(self) -> None:
@@ -359,14 +359,14 @@ class TestCatalogue(unittest.TestCase):
         import audit_texts
 
         data = audit_texts.audit()
-        self.assertEqual(data["total"], 86)
-        self.assertEqual(sum(data["summary"].values()), 86)
+        self.assertEqual(data["total"], 88)
+        self.assertEqual(sum(data["summary"].values()), 88)
         self.assertEqual(data["summary"]["stored"], 64)
-        self.assertEqual(data["summary"]["official_text_located"], 11)
+        self.assertEqual(data["summary"]["official_text_located"], 13)
         self.assertEqual(data["summary"]["internal_law"], 3)
         self.assertEqual(data["summary"]["paywalled"], 6)
         self.assertEqual(data["summary"]["summary_only"], 2)
-        self.assertEqual(len({row["id"] for row in data["records"]}), 86)
+        self.assertEqual(len({row["id"] for row in data["records"]}), 88)
 
     def test_cets_french_units_are_exact_and_page_anchored(self) -> None:
         base = ROOT / "corpus" / "coe-cets-225"
@@ -918,7 +918,7 @@ class TestCatalogue(unittest.TestCase):
 
     def test_candidate_register_counts(self) -> None:
         entries = json.loads((ROOT / "catalog" / "candidates.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(entries), 50)
+        self.assertEqual(len(entries), 53)
         decisions = {"included": 0, "pending": 0, "excluded": 0}
         instruments = corpuslib.load_instruments()
         for entry in entries:
@@ -927,7 +927,7 @@ class TestCatalogue(unittest.TestCase):
                 self.assertIn(entry["instrument_id"], instruments)
             else:
                 self.assertIsNone(entry["instrument_id"])
-        self.assertEqual(decisions, {"included": 32, "pending": 6, "excluded": 12})
+        self.assertEqual(decisions, {"included": 34, "pending": 6, "excluded": 13})
 
     def test_regional_and_reaim_records(self) -> None:
         regional = (
@@ -1317,9 +1317,9 @@ class TestBuild(unittest.TestCase):
         self.assertEqual(summary["counts"]["by_category"]["supranational_law"], 3)
         self.assertEqual(summary["counts"]["by_category"]["regional_law"], 1)
         self.assertEqual(summary["counts"]["by_category"]["cyber_treaty"], 9)
-        self.assertEqual(summary["counts"]["total"], 86)
-        self.assertEqual(summary["counts"]["by_domain"], {"ai": 70, "cyber": 16, "joint": 0})
-        self.assertEqual(summary["counts"]["by_binding"], {"binding": 29, "non_binding": 57})
+        self.assertEqual(summary["counts"]["total"], 88)
+        self.assertEqual(summary["counts"]["by_domain"], {"ai": 72, "cyber": 16, "joint": 0})
+        self.assertEqual(summary["counts"]["by_binding"], {"binding": 31, "non_binding": 57})
 
     def test_site_maps_are_complete_and_neutral(self) -> None:
         import build_site
@@ -1435,7 +1435,7 @@ class TestBuild(unittest.TestCase):
         page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
         ids = set(re.findall(r'<li[^>]*data-instrument-id="([^"]+)"', page))
         self.assertEqual(ids, set(corpuslib.load_instruments()))
-        self.assertEqual(page.count('data-instrument-id='), 86)
+        self.assertEqual(page.count('data-instrument-id='), 88)
         for label in (
             "00 · Index",
             "01 · Overlook",
@@ -1477,13 +1477,13 @@ class TestBuild(unittest.TestCase):
         self.assertIn("Cyber Resilience Act", page)
         self.assertIn("EU Artificial Intelligence Act", page)
         self.assertIn("treaty-based international instruments", page)
-        self.assertIn("20 in force", page)
+        self.assertIn("22 in force", page)
         self.assertIn("5 are not confirmed in force", page)
         self.assertIn("Article 18 VCLT", page)
         self.assertNotIn("19 instruments are binding international law", page)
         self.assertNotIn('class="cyber-status"', page)
         self.assertEqual(page.count('data-weight="highlight"'), 17)
-        self.assertEqual(page.count('data-weight="record"'), 69)
+        self.assertEqual(page.count('data-weight="record"'), 71)
         instruments = corpuslib.load_instruments()
         highlighted = re.findall(
             r'data-weight="highlight" data-instrument-id="([^"]+)"', page
@@ -1496,8 +1496,8 @@ class TestBuild(unittest.TestCase):
             if inst["binding_status"] == "binding"
             and inst["category"] not in {"supranational_law", "regional_law"}
         }
-        self.assertEqual(len(international_binding - set(highlighted)), 18)
-        self.assertEqual(page.count("Treaty-based instrument without a map"), 18)
+        self.assertEqual(len(international_binding - set(highlighted)), 20)
+        self.assertEqual(page.count("Treaty-based instrument without a map"), 20)
         for iid in ("eu-ai-act", "eu-nis2-directive-2022", "eu-cyber-resilience-act-2024"):
             self.assertNotIn(f'data-weight="highlight" data-instrument-id="{iid}"', page)
             self.assertIn(f'data-weight="record" data-instrument-id="{iid}"', page)
@@ -1510,7 +1510,7 @@ class TestBuild(unittest.TestCase):
         self.assertLess(page.find('id="timeline"'), page.find('id="unseen"'))
         self.assertLess(page.find('id="unseen"'), page.find('id="catalogue"'))
         self.assertEqual(page.count('class="tl-item tl-event unseen-item"'), 11)
-        self.assertEqual(page.count('class="tl-item tl-instrument"'), 86)
+        self.assertEqual(page.count('class="tl-item tl-instrument"'), 88)
         self.assertNotIn("Three sets: AI, cyber and treaty-based international law", page)
         self.assertIn("The story, with the instruments in it", page)
         self.assertIn("The argument around the record", page)
@@ -1951,19 +1951,19 @@ class TestBuild(unittest.TestCase):
             if inst["binding_status"] == "binding"
             and inst["category"] not in {"supranational_law", "regional_law"}
         ]
-        self.assertEqual(len(international_treaty_based), 25)
+        self.assertEqual(len(international_treaty_based), 27)
         self.assertEqual(
             sum(1 for inst in international_treaty_based if inst["status"] == "in_force"),
-            20,
+            22,
         )
         self.assertIn(
-            '<p class="stat-number">25</p><p class="stat-label">'
+            '<p class="stat-number">27</p><p class="stat-label">'
             "treaty-based international instruments</p>",
             page,
         )
-        self.assertIn("20 in force · 5 not confirmed", page)
-        self.assertIn("Of the 25 international instruments with binding form", page)
-        self.assertIn("20 are in force and 5 are not confirmed in force", page)
+        self.assertIn("22 in force · 5 not confirmed", page)
+        self.assertIn("Of the 27 international instruments with binding form", page)
+        self.assertIn("22 are in force and 5 are not confirmed in force", page)
         self.assertNotIn("International binding ·", page)
         self.assertIn(f"{len(instruments)} instruments", page)
         self.assertIn(
@@ -2002,8 +2002,8 @@ class TestBuild(unittest.TestCase):
         self.assertIn(
             f"The corpus contains {build_site.number_word(ai_count)} AI-specific treaties", page
         )
-        self.assertIn("It is not 70 AI treaties.", page)
-        self.assertIn("70 AI-domain records and 16 cybersecurity-only records", page)
+        self.assertIn("It is not 72 AI treaties.", page)
+        self.assertIn("72 AI-domain records and 16 cybersecurity-only records", page)
         self.assertNotIn("193 States", page)
         self.assertNotIn("28 States and the EU", page)
 
@@ -2210,8 +2210,8 @@ class TestLinkAudit(unittest.TestCase):
 
     def test_catalog_targets_cover_all_official_sources(self) -> None:
         targets = self.audit.catalog_targets()
-        self.assertEqual(len(targets), 293)
-        self.assertEqual(len({target.instrument_id for target in targets}), 86)
+        self.assertEqual(len(targets), 298)
+        self.assertEqual(len({target.instrument_id for target in targets}), 88)
         self.assertTrue(
             all(target.url.startswith(("https://", "http://")) for target in targets)
         )
@@ -2243,7 +2243,7 @@ class TestLinkAudit(unittest.TestCase):
             if (match := re.match(r"^(\d+)\. ", line))
         }
         self.assertEqual(cited, listed)
-        self.assertEqual(listed, set(range(1, 59)))
+        self.assertEqual(listed, set(range(1, 61)))
 
     def test_targets_cover_all_panels(self) -> None:
         import build_site
@@ -2261,6 +2261,34 @@ class TestLinkAudit(unittest.TestCase):
             targets,
             sorted(targets, key=lambda target: (target.instrument_id, target.source_id)),
         )
+
+
+class KoreanScreenTests(unittest.TestCase):
+    """Focused checks for the two Korean records added on 29 November 2026."""
+
+    def test_korea_philippines_record(self) -> None:
+        inst = read_instrument("korea-philippines-fta-implementation-2024")
+        self.assertEqual(inst["category"], "agreement_ai_provisions")
+        self.assertEqual(inst["binding_status"], "binding")
+        self.assertEqual(inst["status"], "in_force")
+        self.assertEqual(inst["dates"]["signed"], "2023-09-07")
+        self.assertEqual(inst["dates"]["entered_into_force"], "2024-12-31")
+        self.assertEqual(inst["parties"]["counts"]["parties"]["total"], 2)
+        self.assertEqual(len(inst["sources"]), 3)
+        self.assertIn("Article 4(2)(a)(i)", inst["relevance"]["ai_provisions"][0])
+        self.assertIn("no additional legal rights or obligations", inst["legal_nature"]["rationale"])
+
+    def test_korea_un_record(self) -> None:
+        inst = read_instrument("korea-un-undrr-2026")
+        self.assertEqual(inst["category"], "agreement_ai_provisions")
+        self.assertEqual(inst["binding_status"], "binding")
+        self.assertEqual(inst["status"], "in_force")
+        self.assertEqual(inst["dates"]["signed"], "2026-05-11")
+        self.assertEqual(inst["dates"]["entered_into_force"], "2026-05-13")
+        self.assertEqual(inst["parties"]["counts"]["parties"]["total"], 2)
+        self.assertEqual(len(inst["sources"]), 2)
+        self.assertIn("Article 4(2)(d)", inst["relevance"]["ai_provisions"][0])
+        self.assertIn("disaster risk reduction", inst["relevance"]["ai_provisions"][0])
 
 
 if __name__ == "__main__":
