@@ -1,13 +1,13 @@
 {
-  "checked": 287,
+  "checked": 291,
   "audited_on": "2026-11-29",
   "scope": "catalog",
-  "instruments": 82,
+  "instruments": 84,
   "summary": {
     "ok": 188,
-    "anti_bot": 87,
+    "anti_bot": 90,
     "broken": 0,
-    "transient": 12,
+    "transient": 13,
     "live_but_unreachable": 3
   },
   "results": [
@@ -756,9 +756,9 @@
       "source_id": "cis-minsk-english",
       "label": "Prosecutor General's Office of Azerbaijan",
       "url": "https://web.archive.org/web/20220320005205/https://copat.gov.az/docs/Qanunvericilik/Agreement%20on%20Cooperation%20in%20Combating%20Offences%20related%20to%20Computer%20Information%20-%20Commonwealth%20of%20Independent%20States.pdf",
-      "status": 429,
-      "outcome": "anti_bot",
-      "reason": "http_429",
+      "status": 200,
+      "outcome": "ok",
+      "reason": "http_2xx",
       "detail": ""
     },
     {
@@ -906,7 +906,7 @@
       "source_id": "eu-decision-2026-1080",
       "label": "EU Council Decision",
       "url": "https://eur-lex.europa.eu/eli/dec/2026/1080/oj/eng",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -916,7 +916,7 @@
       "source_id": "eu-oj-2026-1081",
       "label": "EU Official Journal",
       "url": "https://eur-lex.europa.eu/eli/agree_internation/2026/1081/oj/eng",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -1036,10 +1036,10 @@
       "source_id": "depa-mfat-overview",
       "label": "New Zealand Ministry of Foreign Affairs and Trade",
       "url": "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/digital-economy-partnership-agreement-depa/overview",
-      "status": 200,
-      "outcome": "ok",
-      "reason": "http_2xx",
-      "detail": ""
+      "status": null,
+      "outcome": "transient",
+      "reason": "timeout",
+      "detail": "TimeoutError"
     },
     {
       "instrument_id": "depa-2020",
@@ -1106,7 +1106,7 @@
       "source_id": "eurlex-act",
       "label": "Official Journal of the European Union",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -1116,7 +1116,7 @@
       "source_id": "eurlex-consolidated",
       "label": "Official Journal of the European Union",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -1126,7 +1126,7 @@
       "source_id": "eurlex-summary",
       "label": "EUR-Lex",
       "url": "https://eur-lex.europa.eu/EN/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -1146,7 +1146,7 @@
       "source_id": "eurlex-cra",
       "label": "Official Journal of the European Union",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj/eng",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -1216,7 +1216,7 @@
       "source_id": "eurlex-nis2",
       "label": "Official Journal of the European Union",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj/eng",
-      "status": 202,
+      "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
       "detail": ""
@@ -2488,6 +2488,26 @@
       "detail": ""
     },
     {
+      "instrument_id": "us-brazil-trade-protocol-2022",
+      "source_id": "state-tias-page",
+      "label": "United States Department of State, Office of Treaty Affairs",
+      "url": "https://www.state.gov/brazil-22-202",
+      "status": 407,
+      "outcome": "anti_bot",
+      "reason": "http_407",
+      "detail": ""
+    },
+    {
+      "instrument_id": "us-brazil-trade-protocol-2022",
+      "source_id": "state-tias-pdf",
+      "label": "United States Department of State, Office of Treaty Affairs",
+      "url": "https://www.state.gov/wp-content/uploads/2023/08/22-202-Brazil-Trade-and-Investment-TIFA-Protocol-10.19.2020.pdf",
+      "status": 407,
+      "outcome": "anti_bot",
+      "reason": "http_407",
+      "detail": ""
+    },
+    {
       "instrument_id": "us-china-cyber-2015",
       "source_id": "whitehouse-factsheet-2015",
       "label": "The White House, Office of the Press Secretary",
@@ -2505,6 +2525,26 @@
       "status": 200,
       "outcome": "ok",
       "reason": "http_2xx",
+      "detail": ""
+    },
+    {
+      "instrument_id": "us-ecuador-trade-protocol-2021",
+      "source_id": "state-tias-page",
+      "label": "United States Department of State, Office of Treaty Affairs",
+      "url": "https://www.state.gov/ecuador-21-805",
+      "status": 407,
+      "outcome": "anti_bot",
+      "reason": "http_407",
+      "detail": ""
+    },
+    {
+      "instrument_id": "us-ecuador-trade-protocol-2021",
+      "source_id": "state-tias-pdf",
+      "label": "United States Department of State, Office of Treaty Affairs",
+      "url": "https://www.state.gov/wp-content/uploads/2022/08/21-805-Ecuador-Trade-and-Investment-TIFA-Protocol-12.8.2020-TIMS-62912.pdf",
+      "status": 407,
+      "outcome": "anti_bot",
+      "reason": "http_407",
       "detail": ""
     },
     {
