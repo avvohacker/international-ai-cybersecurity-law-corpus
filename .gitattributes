@@ -2,4 +2,5 @@
 # Linguist excludes both from GitHub's language statistics.
 build/** linguist-generated
 corpus/*/units.jsonl linguist-generated
+corpus/*/source/** linguist-documentation
 data/natural-earth/** linguist-vendored

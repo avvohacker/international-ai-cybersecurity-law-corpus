@@ -1,5 +1,10 @@
 # international-ai-cybersecurity-law-corpus
 
+[![atlas](https://github.com/avvohacker/international-ai-cybersecurity-law-corpus/actions/workflows/pages.yml/badge.svg)](https://github.com/avvohacker/international-ai-cybersecurity-law-corpus/actions/workflows/pages.yml)
+[![verification: source-checked](https://img.shields.io/badge/verification-source--checked-brightgreen)](docs/methodology.md)
+[![python](https://img.shields.io/badge/python-3.12%2B-blue)](requirements-tools.txt)
+[![license: all rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-lightgrey)](LICENSE)
+
 Source-verified corpus of international artificial intelligence and cybersecurity law: treaties, digital agreements, declarations, resolutions, standards and authoritative materials. Faithful texts, traceable citations, signatures, ratifications and reservations, reproducible builds and documented global coverage, distinguishing binding form, current entry into force and non-binding status.
 
 **Status: first working corpus, verification date 2026-11-29.** The 88 records currently catalogued comprise 72 AI-domain records and 16 cybersecurity-only records: nine cyber treaties (the Budapest Convention, its two protocols ETS 189 and CETS 224, the African Union Malabo Convention, the UN Cybercrime Convention, the Arab Convention on IT Offences, the CIS 2018 Dushanbe Agreement, the CIS 2001 Minsk Agreement and the SCO 2009 Information Security Agreement), three cyber internal-law acts (NIS2, the Cyber Resilience Act and the ECOWAS Cybercrime Directive), and four non-binding instruments — the Paris Call for Trust and Security in Cyberspace, the OECD Recommendation on Digital Security of Critical Activities (OECD/LEGAL/0456), the Pall Mall Code of Practice for States and the 2015 U.S.–China cybersecurity common understanding. The schema records `domains` and the integration plan sets the scope. This is a documented partial coverage, not a claim of completeness. See [coverage](docs/coverage.md), [remaining work](docs/progress.md) and the [cybersecurity integration plan](docs/cybersecurity-integration-plan.md).
