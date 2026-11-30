@@ -1,11 +1,11 @@
 {
   "counts": {
     "by_binding": {
-      "binding": 31,
+      "binding": 32,
       "non_binding": 57
     },
     "by_category": {
-      "agreement_ai_provisions": 14,
+      "agreement_ai_provisions": 15,
       "ai_treaty": 2,
       "cyber_treaty": 9,
       "draft_negotiation": 1,
@@ -17,16 +17,16 @@
       "technical_standard": 8
     },
     "by_domain": {
-      "ai": 72,
+      "ai": 73,
       "cyber": 16,
       "joint": 0
     },
     "by_verification": {
       "full_text_checked": 14,
-      "metadata_verified": 74
+      "metadata_verified": 75
     },
     "full_texts": 64,
-    "total": 88,
+    "total": 89,
     "with_local_original": 63
   },
   "full_text_ids": [
@@ -2709,6 +2709,273 @@
         ],
         "level": "full_text_checked",
         "notes": "The official Portuguese text was read end-to-end and is stored. The Chinese and English authentic texts were not acquired. The legal classification is based on the official Brazilian distinction between an act in the name of the State and an interinstitutional act, together with the agency-level signatories; the MOU's entry-into-force clause is recorded and explained rather than treated as a treaty marker."
+      }
+    },
+    {
+      "binding_status": "binding",
+      "category": "agreement_ai_provisions",
+      "dates": {
+        "entered_into_force": "2024-07-17",
+        "notes": "Signed in 2024; the Concórdia record gives 17 July 2024. Article 8 provides that the Complementary Adjustment enters into force on the date of signature and remains in force for two years, automatically renewed until its object is fulfilled unless a Party gives notice. The published HTML text leaves the day and month blank in the signature line, so the date is taken from the Concórdia registry record. The instrument was concluded by the Brazilian Secretary-General of Foreign Affairs and the Uruguayan interim Minister of Foreign Affairs.",
+        "signed": "2024-07-17",
+        "verified_on": "2026-11-30"
+      },
+      "domains": [
+        "ai"
+      ],
+      "gaps": [
+        "Metadata-only record: the official Portuguese text was read for Article 1 and the final clauses, but no full text, hash or citable units are stored and the text was not segmented.",
+        "Artificial intelligence appears in the project title and in Article 1 as the subject of a health technical-cooperation project; there is no AI-specific standard, regulation, prohibition, liability rule, data-governance obligation or dedicated AI authority.",
+        "The project document to be agreed by the implementing institutions under Article 1 was not located or read; no work plan, report or evaluation was verified.",
+        "The published HTML signature line leaves the date blank; 17 July 2024 is the date recorded by the Concórdia registry.",
+        "The Spanish text was not separately read; the final clause records that the Portuguese and Spanish texts are equally valid.",
+        "The 1975 Brazil–Uruguay Basic Agreement on Scientific and Technical Cooperation is referenced but not separately catalogued."
+      ],
+      "id": "brazil-uruguay-ai-health-2024",
+      "instrument_type": "agreement",
+      "issuer": [
+        {
+          "name": "Government of the Federative Republic of Brazil",
+          "role": "co_issuer"
+        },
+        {
+          "name": "Government of the Oriental Republic of Uruguay",
+          "role": "co_issuer"
+        }
+      ],
+      "languages": {
+        "authentic": [
+          "pt",
+          "es"
+        ],
+        "note": "The final clause records that the Complementary Adjustment was signed in two original copies in Portuguese and Spanish, both equally valid. The Portuguese text was read.",
+        "translations": []
+      },
+      "legal_nature": {
+        "qualification": "treaty",
+        "rationale": "A complementary adjustment to the 1975 Brazil–Uruguay Basic Agreement on Scientific and Technical Cooperation, signed by the Brazilian Secretary-General of Foreign Affairs and the Uruguayan interim Minister of Foreign Affairs in the name of the two Governments. Article 8 provides for entry into force on signature, a two-year term, automatic renewal, amendment by mutual consent and denunciation; Articles 2–4 create binding obligations to designate implementing institutions and to provide technical cooperation. It is an international agreement in simplified form, not a non-binding memorandum of understanding.",
+        "source_ids": [
+          "concordia-record",
+          "concordia-text"
+        ]
+      },
+      "parties": {
+        "act": "treaty_signature",
+        "as_of": "2026-11-30",
+        "counts": {
+          "accessions": {
+            "basis": "not_applicable",
+            "note": "Bilateral complementary adjustment; no accession procedure or third-party accession is recorded.",
+            "total": null,
+            "verified": 0
+          },
+          "parties": {
+            "basis": "verified_total",
+            "source_ids": [
+              "concordia-record",
+              "concordia-text"
+            ],
+            "total": 2,
+            "verified": 2
+          },
+          "ratifications": {
+            "basis": "not_applicable",
+            "note": "The Complementary Adjustment enters into force on signature; no separate ratification tally is maintained.",
+            "total": null,
+            "verified": 0
+          }
+        },
+        "declarations": [],
+        "entries": [
+          {
+            "entry_into_force": "2024-07-17",
+            "notes": [
+              "Signed by Maria Laura da Rocha, Secretary-General of the Ministry of Foreign Affairs."
+            ],
+            "party": "Brazil",
+            "role": "party",
+            "signature": "2024-07-17"
+          },
+          {
+            "entry_into_force": "2024-07-17",
+            "notes": [
+              "Signed by Nicolás Albertoni, interim Minister of Foreign Affairs."
+            ],
+            "party": "Uruguay",
+            "role": "party",
+            "signature": "2024-07-17"
+          }
+        ],
+        "notifications": [],
+        "objections": [],
+        "reservations": [],
+        "source_ids": [
+          "concordia-record",
+          "concordia-text"
+        ],
+        "summary": "Two Parties: the Federative Republic of Brazil and the Oriental Republic of Uruguay. Signed and in force on 17 July 2024 according to the Concórdia record; no ratification or accession procedure is recorded.",
+        "unknowns": [
+          "The exact signature date in the published HTML is blank; the registry date is used.",
+          "No implementing project document, work plan, report or evaluation was located.",
+          "No notification, amendment or denunciation was recorded as of 30 November 2026."
+        ],
+        "withdrawals": []
+      },
+      "provenance": {
+        "assertions": [
+          {
+            "date": "2026-11-30",
+            "field": "title",
+            "locator": "Concórdia record and title of the official Portuguese text",
+            "method": "registry_read",
+            "source_ids": [
+              "concordia-record",
+              "concordia-text"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "field": "dates",
+            "locator": "Concórdia record (celebrated 17/07/2024; in force) and Article 8 of the official text",
+            "method": "registry_read",
+            "source_ids": [
+              "concordia-record",
+              "concordia-text"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "field": "parties",
+            "locator": "Concórdia record and signature block of the official text",
+            "method": "official_text_read",
+            "source_ids": [
+              "concordia-record",
+              "concordia-text"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "field": "legal_nature",
+            "locator": "Articles 2–4 and 8–10 and the signature block",
+            "method": "official_text_read",
+            "source_ids": [
+              "concordia-text"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "field": "provisions",
+            "locator": "Article 1 (object and purpose), Article 2 (implementing institutions), Articles 3–4 (obligations and joint documents)",
+            "method": "official_text_read",
+            "source_ids": [
+              "concordia-text"
+            ]
+          },
+          {
+            "date": "2026-11-30",
+            "field": "languages",
+            "locator": "final clauses",
+            "method": "official_text_read",
+            "source_ids": [
+              "concordia-text"
+            ]
+          }
+        ],
+        "discovered_via": "Brazilian treaty-series screen; official Concórdia full-text search for 'inteligência artificial' on 30 November 2026.",
+        "search_dates": [
+          "2026-11-30"
+        ]
+      },
+      "related": [
+        {
+          "id": "brazil-china-ai-mou-2025",
+          "note": "Another Brazilian bilateral AI instrument, but an interinstitutional non-binding MOU rather than a treaty.",
+          "relation": "related"
+        },
+        {
+          "id": "us-brazil-trade-protocol-2022",
+          "note": "Another binding Brazilian agreement with an express AI reference, in that case on customs risk management.",
+          "relation": "related"
+        },
+        {
+          "id": "waico-establishment-agreement-2026",
+          "note": "Brazil signed the WAICO establishment agreement on 16 July 2026; it is a separate AI-specific treaty and is not in force.",
+          "relation": "related"
+        }
+      ],
+      "relevance": {
+        "ai_provisions": [
+          "Article 1: the object is the implementation of the project 'Assistive technologies, data science and artificial intelligence applied to health'; the purpose is to collaborate on the use of assistive technologies, data science and AI applied to health.",
+          "Article 2: Brazil designates the Brazilian Cooperation Agency, the Ministry of Health and the Federal University of Health Sciences of Porto Alegre; Uruguay designates the Uruguayan International Cooperation Agency and the Technological University of Uruguay.",
+          "Articles 3–4: the Parties undertake to send technicians, provide facilities and information, ensure continuity of activities and produce regular reports; documents resulting from the project are jointly owned."
+        ],
+        "excluded_scope": "The AI reference is the subject of a health technical-cooperation project. The Complementary Adjustment creates no AI-specific standard, regulation, prohibition, liability rule, data-governance obligation, market-access condition, military-AI commitment or dedicated AI authority.",
+        "reason": "A binding bilateral complementary adjustment in force whose object is a technical-cooperation project on assistive technologies, data science and artificial intelligence applied to health. It is catalogued as an agreement with AI provisions, not as an AI-specific treaty.",
+        "source_ids": [
+          "concordia-record",
+          "concordia-text"
+        ]
+      },
+      "rights": {
+        "licence": "Brazilian Government official publication",
+        "note": "Official Concórdia record and official Portuguese text. No copy is stored; reusers should consult the Ministry of Foreign Affairs' terms of use.",
+        "status": "public_official_text",
+        "url": "https://concordia.itamaraty.gov.br/acordo/12837"
+      },
+      "sources": [
+        {
+          "accessed": "2026-11-30",
+          "http_status": 200,
+          "id": "concordia-record",
+          "kind": "registry",
+          "language": "pt",
+          "note": "Official Concórdia record: title, celebration date 17 July 2024, status 'Em vigor', party Uruguay, direct internalization and signature method.",
+          "publisher": "Ministry of Foreign Affairs of the Federative Republic of Brazil",
+          "url": "https://concordia.itamaraty.gov.br/acordo/12837"
+        },
+        {
+          "accessed": "2026-11-30",
+          "http_status": 200,
+          "id": "concordia-text",
+          "kind": "official_primary",
+          "language": "pt",
+          "note": "Official Portuguese text, ten articles. Article 1 names the project on assistive technologies, data science and artificial intelligence applied to health; Article 8 provides for entry into force on signature and a two-year term; the final clause records two equally valid originals in Portuguese and Spanish.",
+          "publisher": "Ministry of Foreign Affairs of the Federative Republic of Brazil",
+          "url": "https://aplicacao.itamaraty.gov.br/ApiConcordia/Acordo/integra-acordo-html/12837"
+        }
+      ],
+      "status": "in_force",
+      "status_note": "In force between Brazil and Uruguay since 17 July 2024, according to the Concórdia record and Article 8. The Complementary Adjustment has a two-year term, is automatically renewed until its object is fulfilled and may be denounced with three months' notice. It is a binding technical-cooperation agreement, not an AI-specific treaty.",
+      "title": {
+        "english": "Complementary Adjustment to the Basic Agreement on Scientific and Technical Cooperation between the Government of the Federative Republic of Brazil and the Government of the Oriental Republic of Uruguay for the Project 'Assistive Technologies, Data Science and Artificial Intelligence Applied to Health'",
+        "official": "Ajuste Complementar ao “Acordo Básico de Cooperação Científica e Técnica entre o Governo da República Federativa do Brasil e o Governo da República Oriental do Uruguai” para o Projeto \"Tecnologias Assistivas, Ciência de Dados e Inteligência Artificial Aplicadas à Saúde\"",
+        "short": "Brazil–Uruguay AI Health Cooperation Adjustment (2024)"
+      },
+      "verification": {
+        "checks": [
+          {
+            "check": "Concórdia registry record read.",
+            "date": "2026-11-30",
+            "result": "Records the title, celebration on 17 July 2024, status 'Em vigor', Uruguay as the other party, direct internalization and signature as the method of producing effects."
+          },
+          {
+            "check": "Official Portuguese text read for the AI provision and final clauses.",
+            "date": "2026-11-30",
+            "result": "Article 1 names the project on assistive technologies, data science and AI applied to health; Article 2 designates the implementing institutions; Articles 3–4 set cooperation obligations; Article 8 provides for entry into force on signature and a two-year renewable term; Article 10 provides for denunciation."
+          },
+          {
+            "check": "AI reference read in context.",
+            "date": "2026-11-30",
+            "result": "AI appears in the project title and in Article 1 as the subject of the health cooperation project; no other AI-specific clause, standard, prohibition or regulator was located."
+          },
+          {
+            "check": "Legal nature checked against the text, not the title.",
+            "date": "2026-11-30",
+            "result": "The instrument is signed by the Brazilian Secretary-General of Foreign Affairs and the Uruguayan interim Minister of Foreign Affairs, creates binding obligations and enters into force on signature under Article 8; it is an international agreement in simplified form, not a non-binding MOU."
+          }
+        ],
+        "level": "metadata_verified",
+        "notes": "Metadata-only: the official Portuguese text was read for Article 1 and the final clauses, but no full text, hash or citable units are stored. The Spanish text was not separately read."
       }
     },
     {
