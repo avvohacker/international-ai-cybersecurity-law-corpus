@@ -91,6 +91,59 @@ class ScreenRegisterTests(unittest.TestCase):
                     f"{record['id']}: {source['url']}",
                 )
 
+    def test_all_documented_series_are_registered(self) -> None:
+        self.assertEqual(
+            {record["id"] for record in self.records},
+            {
+                "br-concordia-2026",
+                "ca-treaty-series-2026",
+                "cl-ley-chile-tratados-2026",
+                "co-biblioteca-virtual-tratados-2026",
+                "kr-treaty-database-2026",
+                "mx-sre-treaty-registry-2026",
+                "pe-archivo-nacional-tratados-2026",
+                "sg-treaty-series-2026",
+                "us-tias-2026",
+                "us-treaties-in-force-2026",
+                "uy-approval-laws-2024-2026",
+                "uy-approval-laws-gap-2024",
+                "uy-treaty-registry-2026-12-01",
+            },
+        )
+
+    def test_positive_series_record_their_hits(self) -> None:
+        for screen_id in ("br-concordia-2026", "kr-treaty-database-2026", "us-tias-2026"):
+            record = next(item for item in self.records if item["id"] == screen_id)
+            self.assertEqual(record["result"], "positive", screen_id)
+            self.assertTrue(record["hits"], screen_id)
+            self.assertTrue(
+                any(hit["outcome"] == "included" for hit in record["hits"]),
+                screen_id,
+            )
+
+    def test_brazil_records_waico_from_the_title_export(self) -> None:
+        record = next(item for item in self.records if item["id"] == "br-concordia-2026")
+        waico = [hit for hit in record["hits"] if hit["id"] == "13364"]
+        self.assertEqual(len(waico), 1)
+        self.assertIn("title export", waico[0]["note"])
+        self.assertEqual(record["population"]["declared"], 12612)
+
+    def test_singapore_blocked_series_keeps_alternative_hits(self) -> None:
+        record = next(item for item in self.records if item["id"] == "sg-treaty-series-2026")
+        self.assertEqual(record["coverage"], "blocked")
+        self.assertEqual(record["result"], "inconclusive")
+        self.assertEqual(record["population"]["screened"], 0)
+        self.assertEqual({hit["id"] for hit in record["hits"]}, {"EUSDTA", "ESDEA"})
+
+    def test_us_treaties_in_force_is_title_level_negative(self) -> None:
+        record = next(
+            item for item in self.records if item["id"] == "us-treaties-in-force-2026"
+        )
+        self.assertEqual(record["result"], "negative")
+        self.assertEqual(record["coverage"], "title_only")
+        self.assertEqual(record["population"]["screened"], 551)
+        self.assertEqual(record["population"]["unit"], "pages")
+
     def test_uruguay_gap_record_is_complete_negative(self) -> None:
         record = next(
             item for item in self.records if item["id"] == "uy-approval-laws-gap-2024"

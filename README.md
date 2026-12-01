@@ -86,7 +86,7 @@ catalog/
   instruments/*.json     one record per instrument (the source of truth)
   candidates.json        candidate register with include/exclude/pending decisions
   acquisitions.json      URLs, access dates and SHA-256 of stored originals
-  screens.json           machine-readable register of negative and blocked screens
+  screens.json           machine-readable register of positive, negative and blocked screens
 corpus/
   <instrument-id>/
     source/              acquired originals (PDF or HTML), only where rights permit
