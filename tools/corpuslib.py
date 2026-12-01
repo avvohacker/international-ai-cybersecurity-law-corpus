@@ -22,6 +22,7 @@ CATALOG_DIR = ROOT / "catalog" / "instruments"
 CORPUS_DIR = ROOT / "corpus"
 BUILD_DIR = ROOT / "build"
 SCHEMA_DIR = ROOT / "schema"
+SCREENS_PATH = ROOT / "catalog" / "screens.json"
 
 CATEGORIES = {
     "ai_treaty": "Treaty specifically dedicated to artificial intelligence",
@@ -901,6 +902,121 @@ def validate_candidates(instruments: dict[str, dict[str, Any]], report: Report) 
             )
 
 
+_SCREENS_SCHEMA: dict[str, Any] | None = None
+
+
+def screens_schema() -> dict[str, Any]:
+    global _SCREENS_SCHEMA
+    if _SCREENS_SCHEMA is None:
+        _SCREENS_SCHEMA = load_json(SCHEMA_DIR / "screens.schema.json")
+    return _SCREENS_SCHEMA
+
+
+def validate_screens(report: Report) -> None:
+    """Validate the machine-readable register of corpus screens."""
+    path_label = "catalog/screens.json"
+    if not SCREENS_PATH.exists():
+        report.error("screens_missing", path_label, "screen register is missing")
+        return
+    try:
+        screens = load_json(SCREENS_PATH)
+    except json.JSONDecodeError as exc:
+        report.error("screens_invalid_json", path_label, str(exc))
+        return
+    if not isinstance(screens, list):
+        report.error("screens_not_array", path_label, "register must be a JSON array")
+        return
+    try:
+        validator = Draft202012Validator(
+            screens_schema(), format_checker=FormatChecker()
+        )
+        schema_errors = sorted(
+            validator.iter_errors(screens), key=lambda e: list(e.absolute_path)
+        )
+    except Exception as exc:  # a broken schema is a repository error
+        report.error("screens_schema_invalid", path_label, f"cannot load schema: {exc}")
+        return
+    for err in schema_errors:
+        parts = list(err.absolute_path)
+        where = f"{path_label}[{parts[0]}]" if parts else path_label
+        sub = "/".join(str(part) for part in parts[1:]) or "(root)"
+        report.error("screens_schema_error", where, f"{sub}: {err.message}")
+
+    seen: set[str] = set()
+    order: list[str] = []
+    for index, screen in enumerate(screens):
+        where = f"{path_label}[{index}]"
+        if not isinstance(screen, dict):
+            continue
+
+        sid = screen.get("id")
+        if sid in seen:
+            report.error("screens_duplicate_id", where, f"duplicate id {sid!r}")
+        if isinstance(sid, str):
+            seen.add(sid)
+            order.append(sid)
+
+        window = screen.get("window")
+        if (
+            isinstance(window, dict)
+            and is_iso_date(window.get("from"))
+            and is_iso_date(window.get("to"))
+            and date.fromisoformat(window["from"]) > date.fromisoformat(window["to"])
+        ):
+            report.error(
+                "screens_window_order", where, "window.from is after window.to"
+            )
+
+        population = screen.get("population") or {}
+        declared = population.get("declared")
+        screened = population.get("screened")
+        if (
+            isinstance(declared, int)
+            and isinstance(screened, int)
+            and screened > declared
+        ):
+            report.error(
+                "screens_population",
+                where,
+                "population.screened exceeds population.declared",
+            )
+
+        result = screen.get("result")
+        coverage = screen.get("coverage")
+        hits = screen.get("hits") or []
+        terms = screen.get("terms") or []
+        limitations = screen.get("limitations") or []
+        if result == "negative" and hits:
+            report.error(
+                "screens_negative_hits", where, "a negative result must not carry hits"
+            )
+        if result == "positive" and not any(
+            isinstance(hit, dict) and hit.get("outcome") == "included"
+            for hit in hits
+        ):
+            report.error(
+                "screens_positive_no_hit", where, "a positive result needs an included hit"
+            )
+        if result in {"negative", "positive"} and not terms:
+            report.error(
+                "screens_terms_missing",
+                where,
+                "a completed screen must state its search terms",
+            )
+        if coverage in {"partial", "title_only", "blocked"} and not limitations:
+            report.error(
+                "screens_limits_missing",
+                where,
+                f"coverage {coverage!r} requires at least one limitation",
+            )
+        if coverage == "blocked" and result != "inconclusive":
+            report.error(
+                "screens_blocked_result", where, "a blocked screen must be inconclusive"
+            )
+    if order != sorted(order):
+        report.error("screens_order", path_label, "records must be sorted by id")
+
+
 def load_units(iid: str) -> list[dict[str, Any]]:
     path = CORPUS_DIR / iid / "units.jsonl"
     if not path.exists():
@@ -918,6 +1034,7 @@ def validate(report: Report | None = None) -> Report:
         validate_instrument(inst, report, path.name)
         validate_corpus_text(inst, report)
     validate_candidates(instruments, report)
+    validate_screens(report)
 
     # Cross-instrument references must resolve.
     for iid, inst in instruments.items():

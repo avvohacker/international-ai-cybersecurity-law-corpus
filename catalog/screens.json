@@ -1,0 +1,260 @@
+[
+  {
+    "id": "ca-treaty-series-2026",
+    "jurisdiction": "CA",
+    "series": "Canada Treaty Series database",
+    "method": "index_search",
+    "coverage": "partial",
+    "source_status": "online",
+    "population": {"declared": 4438, "screened": 4438, "unit": "treaty records"},
+    "terms": [
+      "artificial intelligence",
+      "intelligence artificielle",
+      "machine learning",
+      "apprentissage automatique",
+      "emerging technology",
+      "emerging technologies",
+      "algorithm",
+      "algorithmic"
+    ],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "database full-text index search, not a page-by-page read of all 4,438 records",
+      "texts not loaded in the database could not be searched"
+    ],
+    "checked_at": "2026-11-29",
+    "sources": [
+      {"url": "https://www.treaty-accord.gc.ca/", "retrieved_at": "2026-11-29", "rows": 4438}
+    ]
+  },
+  {
+    "id": "cl-ley-chile-tratados-2026",
+    "jurisdiction": "CL",
+    "series": "Ley Chile treaty database, Biblioteca del Congreso Nacional",
+    "method": "title_screen",
+    "coverage": "title_only",
+    "source_status": "online",
+    "population": {"declared": 3512, "screened": 3512, "unit": "treaty records"},
+    "terms": [
+      "inteligencia artificial",
+      "algoritmo",
+      "aprendizaje automático",
+      "machine learning",
+      "IA"
+    ],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "title screen of 3,512 records; only the 260 records above 5,000 characters of text were searched in full",
+      "504 records are short or decree-only",
+      "the BCN record often omits the treaty annex"
+    ],
+    "checked_at": "2026-11-30",
+    "sources": [
+      {"url": "https://www.bcn.cl/leychile/", "retrieved_at": "2026-11-30", "rows": 3512}
+    ]
+  },
+  {
+    "id": "co-biblioteca-virtual-tratados-2026",
+    "jurisdiction": "CO",
+    "series": "Biblioteca Virtual de Tratados, Cancillería",
+    "method": "mixed",
+    "coverage": "title_only",
+    "source_status": "online",
+    "population": {"declared": 2536, "screened": 2536, "unit": "treaty records"},
+    "terms": [
+      "inteligencia artificial",
+      "artificial intelligence",
+      "algoritmo",
+      "aprendizaje automático",
+      "machine learning",
+      "robot"
+    ],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "only 125 records carry a text layer above 500 characters; 2,401 are image-only scans or shorter",
+      "628 records list additional documents that were not retrieved",
+      "the registry omits the modern bilateral FTAs"
+    ],
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://sismre.cancilleria.gov.co/publica/tratados/informacionTratado",
+        "retrieved_at": "2026-12-01",
+        "rows": 2536
+      }
+    ]
+  },
+  {
+    "id": "mx-sre-treaty-registry-2026",
+    "jurisdiction": "MX",
+    "series": "SRE Biblioteca Virtual de Tratados Internacionales",
+    "method": "title_screen",
+    "coverage": "title_only",
+    "source_status": "online",
+    "window": {"from": "1836-01-01", "to": "2023-12-31"},
+    "population": {"declared": 1510, "screened": 1510, "unit": "treaty records"},
+    "terms": [
+      "inteligencia artificial",
+      "algoritmo",
+      "aprendizaje automático",
+      "machine learning",
+      "robot"
+    ],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "title-level screen, not a page-by-page read of all 1,510 texts",
+      "the registry's keyword search is metadata-only",
+      "instruments outside the in-force registry were checked separately"
+    ],
+    "checked_at": "2026-11-30",
+    "sources": [
+      {"url": "https://cja.sre.gob.mx/tratadosmexico/buscador", "retrieved_at": "2026-11-30", "rows": 1510}
+    ]
+  },
+  {
+    "id": "pe-archivo-nacional-tratados-2026",
+    "jurisdiction": "PE",
+    "series": "Archivo Nacional de Tratados, Ministerio de Relaciones Exteriores",
+    "method": "title_screen",
+    "coverage": "title_only",
+    "source_status": "online",
+    "window": {"from": "1821-01-01", "to": "2026-05-30"},
+    "population": {"declared": 5338, "screened": 5338, "unit": "treaty records"},
+    "terms": [
+      "inteligencia artificial",
+      "algoritmo",
+      "aprendizaje automático",
+      "machine learning",
+      "robot"
+    ],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "the live registry is captcha-gated, so records and documents were not enumerated",
+      "the open-data lists have a cut-off of 30 May 2026",
+      "the 79 AI-adjacent titles were not read in full"
+    ],
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://www.datosabiertos.gob.pe/dataset/tratados-bilaterales-desde-1821-hasta-el-2026-%E2%80%93-ministerio-de-relaciones-exteriores-%E2%80%93-rree-0",
+        "retrieved_at": "2026-12-01",
+        "rows": 3932
+      },
+      {
+        "url": "https://www.datosabiertos.gob.pe/dataset/tratados-multilaterales-desde-1826-hasta-el-2026-%E2%80%93-ministerio-de-relaciones-exteriores-%E2%80%93",
+        "retrieved_at": "2026-12-01",
+        "rows": 1406
+      }
+    ]
+  },
+  {
+    "id": "uy-approval-laws-2024-2026",
+    "jurisdiction": "UY",
+    "series": "National treaty series through the laws approving treaties",
+    "method": "mixed",
+    "coverage": "partial",
+    "source_status": "online",
+    "window": {"from": "2024-01-01", "to": "2026-11-18"},
+    "population": {"declared": null, "screened": 302, "unit": "laws"},
+    "terms": [
+      "inteligencia artificial",
+      "algoritmo",
+      "machine learning",
+      "aprendizaje automático",
+      "robot"
+    ],
+    "hits": [],
+    "result": "negative",
+    "missing": [
+      {
+        "id": "20.447",
+        "note": "omitted from the Parliament 2025 view; promulgated 16 December 2025; property transfer, not AI-related"
+      },
+      {
+        "id": "20.458",
+        "note": "omitted from the Parliament 2025 view; promulgated 29 December 2025; unemployment benefit, not AI-related"
+      }
+    ],
+    "limitations": [
+      "the IMPO text of an approving law is the approving formula, not the annexed treaty",
+      "a treaty signed and not yet approved by Parliament is invisible to this screen",
+      "the two laws omitted from the Parliament list were screened by title only"
+    ],
+    "checked_at": "2026-12-01",
+    "sources": [
+      {
+        "url": "https://parlamento.gub.uy/transparencia/datos-abiertos/leyes-promulgadas/csv",
+        "retrieved_at": "2026-12-01",
+        "sha256": "4d7cdd94d71ca70b25e195f68a587283f4a6c70c00f9930e3f61beeb385cb7a6",
+        "rows": 4822
+      },
+      {
+        "url": "https://parlamento.gub.uy/camarasycomisiones/representantes/transparencia/datos-abiertos/leyes-promulgadas",
+        "retrieved_at": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "uy-approval-laws-gap-2024",
+    "jurisdiction": "UY",
+    "series": "Laws promulgated between 1 January and 11 March 2024",
+    "method": "title_screen",
+    "coverage": "complete",
+    "source_status": "online",
+    "window": {"from": "2024-01-01", "to": "2024-03-11"},
+    "population": {"declared": 0, "screened": 0, "unit": "laws"},
+    "terms": [
+      "inteligencia artificial",
+      "algoritmo",
+      "machine learning",
+      "aprendizaje automático",
+      "robot"
+    ],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "covers promulgated laws only; a treaty signed and not yet approved is outside this check"
+    ],
+    "checked_at": "2026-12-01",
+    "notes": "Ley 20.246 (29 December 2023) is followed directly by Ley 20.247 (12 March 2024), and the 308 law numbers from 20.247 to 20.554 are continuous.",
+    "sources": [
+      {
+        "url": "https://parlamento.gub.uy/documentosyleyes/leyes?Fechadesde=01-01-2024&Fechahasta=11-03-2024",
+        "retrieved_at": "2026-12-01"
+      },
+      {
+        "url": "https://parlamento.gub.uy/transparencia/datos-abiertos/leyes-promulgadas/csv",
+        "retrieved_at": "2026-12-01",
+        "sha256": "4d7cdd94d71ca70b25e195f68a587283f4a6c70c00f9930e3f61beeb385cb7a6",
+        "rows": 4822
+      }
+    ]
+  },
+  {
+    "id": "uy-treaty-registry-2026-12-01",
+    "jurisdiction": "UY",
+    "series": "Base Pública de Información sobre Acuerdos Internacionales Suscritos por Uruguay",
+    "method": "registry_query",
+    "coverage": "blocked",
+    "source_status": "maintenance",
+    "population": {"declared": null, "screened": 0, "unit": "treaty records"},
+    "terms": [],
+    "hits": [],
+    "result": "inconclusive",
+    "limitations": [
+      "every request returns HTTP 301 to mantenimiento.mrree.gub.uy",
+      "the Wayback Machine holds only the search page, with no record pages or export",
+      "the host serves an incomplete TLS chain, so the redirect was read with verification disabled"
+    ],
+    "checked_at": "2026-12-01",
+    "notes": "Retested at 22:06 UTC; the Ministry describes the database as holding more than 5,000 international acts.",
+    "sources": [
+      {"url": "https://tratados.mrree.gub.uy/", "retrieved_at": "2026-12-01"}
+    ]
+  }
+]

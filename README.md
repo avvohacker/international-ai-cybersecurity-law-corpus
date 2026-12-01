@@ -86,6 +86,7 @@ catalog/
   instruments/*.json     one record per instrument (the source of truth)
   candidates.json        candidate register with include/exclude/pending decisions
   acquisitions.json      URLs, access dates and SHA-256 of stored originals
+  screens.json           machine-readable register of negative and blocked screens
 corpus/
   <instrument-id>/
     source/              acquired originals (PDF or HTML), only where rights permit
@@ -93,7 +94,7 @@ corpus/
     pages.json           page-to-character map
     units.jsonl          citable units with exact character and page anchors
     manifest.json        file list, roles, sizes and SHA-256
-schema/                  JSON Schemas for instrument and candidate records
+schema/                  JSON Schemas for instrument, candidate and screen records
 tools/                   acquisition, extraction, segmentation, manifest, build and atlas tools
 tests/                   integrity, schema, anchor and determinism tests
 docs/                    methodology, research log, coverage matrix, progress
