@@ -1,5 +1,133 @@
 [
   {
+    "id": "br-concordia-2026",
+    "jurisdiction": "BR",
+    "series": "Portal Concórdia, Ministério das Relações Exteriores",
+    "method": "index_search",
+    "coverage": "partial",
+    "source_status": "online",
+    "population": {"declared": 12612, "screened": 12612, "unit": "treaty records"},
+    "terms": [
+      "inteligência artificial",
+      "inteligencia artificial",
+      "aprendizado de máquina",
+      "aprendizagem de máquina",
+      "machine learning",
+      "algoritmo",
+      "algoritmos"
+    ],
+    "hits": [
+      {
+        "id": "12837",
+        "title": "Brazil–Uruguay Complementary Adjustment (17 July 2024)",
+        "outcome": "included",
+        "note": "new record: assistive technologies, data science and AI applied to health"
+      },
+      {
+        "id": "12427",
+        "title": "U.S.–Brazil Trade Protocol (19 October 2020)",
+        "outcome": "included",
+        "note": "already catalogued as us-brazil-trade-protocol-2022; Annex I, Article 6(7)"
+      },
+      {
+        "id": "13364",
+        "title": "WAICO establishment agreement",
+        "outcome": "included",
+        "note": "already catalogued; found through the title export, not the full-text index"
+      },
+      {
+        "id": "13246",
+        "title": "Brazil–EU Digital Partnership (12 June 2026)",
+        "outcome": "excluded",
+        "note": "expressly creates no legal rights or obligations"
+      },
+      {
+        "id": "13027",
+        "title": "Brazil–France Cultural Cooperation Agreement (6 June 2025)",
+        "outcome": "excluded",
+        "note": "binding form but not in force; AI appears only in a copyright-consultation clause"
+      },
+      {
+        "id": "13534",
+        "title": "Brazil–Philippines Agriculture MOU (14 November 2026)",
+        "outcome": "excluded",
+        "note": "non-binding and agriculture-wide"
+      },
+      {
+        "id": "13175",
+        "title": "Brazil–Korea Trade and Productive Integration Arrangement (23 February 2026)",
+        "outcome": "excluded",
+        "note": "AI appears only in a list of future technologies"
+      },
+      {
+        "id": "12787",
+        "title": "Brazil–France Strategic Partnership Action Plan (28 March 2024)",
+        "outcome": "excluded",
+        "note": "declaratory action plan"
+      },
+      {
+        "id": "12655",
+        "title": "Brazil–Argentina Joint Declaration (23 January 2023)",
+        "outcome": "excluded",
+        "note": "declaratory"
+      },
+      {
+        "id": "13105",
+        "title": "Brazil–Russia Political Consultations Plan 2026–2029 (26 September 2025)",
+        "outcome": "excluded",
+        "note": "declaratory"
+      },
+      {
+        "id": "12840",
+        "title": "Brazil–Chile Joint Declaration (5 August 2024)",
+        "outcome": "excluded",
+        "note": "declaratory"
+      },
+      {
+        "id": "12832",
+        "title": "Brazil–China COSBAN minutes (6 June 2024)",
+        "outcome": "excluded",
+        "note": "declaratory"
+      },
+      {
+        "id": "12808",
+        "title": "Brazil–South Africa Joint Commission (23 April 2024)",
+        "outcome": "excluded",
+        "note": "declaratory"
+      },
+      {
+        "id": "12416",
+        "title": "Brazil–Chile Telecommunications and Digital Economy MOU (24 July 2020)",
+        "outcome": "excluded",
+        "note": "non-binding"
+      },
+      {
+        "id": "12076",
+        "title": "MERCOSUR Government Procurement Protocol (21 December 2017)",
+        "outcome": "excluded",
+        "note": "false positive: 'Agencia Federal de Inteligencia' and 'piedra artificial'"
+      }
+    ],
+    "result": "positive",
+    "limitations": [
+      "the content search covers only records whose text is loaded; WAICO was found only through the title export",
+      "index search, not a page-by-page read of all 12,612 records",
+      "the IA abbreviation and the adjacent terms are unreliable because the engine matches substrings"
+    ],
+    "checked_at": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://concordia.itamaraty.gov.br/",
+        "retrieved_at": "2026-11-30",
+        "rows": 12612
+      },
+      {
+        "url": "https://aplicacao.itamaraty.gov.br/ApiConcordia/",
+        "retrieved_at": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "ca-treaty-series-2026",
     "jurisdiction": "CA",
     "series": "Canada Treaty Series database",
@@ -88,6 +216,67 @@
     ]
   },
   {
+    "id": "kr-treaty-database-2026",
+    "jurisdiction": "KR",
+    "series": "국가법령정보센터 treaty database, Ministry of Government Legislation",
+    "method": "index_search",
+    "coverage": "partial",
+    "source_status": "online",
+    "population": {"declared": 3615, "screened": 3615, "unit": "treaty records"},
+    "terms": [
+      "인공지능",
+      "artificial intelligence",
+      "기계학습",
+      "machine learning",
+      "알고리즘",
+      "algorithm",
+      "emerging technology",
+      "신기술"
+    ],
+    "hits": [
+      {
+        "id": "17087",
+        "title": "DEPA",
+        "outcome": "included",
+        "note": "already catalogued"
+      },
+      {
+        "id": "16363",
+        "title": "Korea–Singapore Digital Partnership Agreement",
+        "outcome": "included",
+        "note": "already catalogued"
+      },
+      {
+        "id": "17329",
+        "title": "Korea–Philippines FTA Chapter 7 Implementing Arrangement (Treaty No. 2596)",
+        "outcome": "included",
+        "note": "new record; Article 4(2)(a)(i)"
+      },
+      {
+        "id": "18003",
+        "title": "Korea–UN UNDRR Office and Training Institute Agreement (Treaty No. 2630)",
+        "outcome": "included",
+        "note": "new record; Article 4(2)(d)"
+      },
+      {
+        "id": "14831",
+        "title": "1995 Korea–US nuclear safety information exchange (Treaty No. 1995-274)",
+        "outcome": "excluded",
+        "note": "only one research bullet in Addendum B; status after the initial five-year term not verified"
+      }
+    ],
+    "result": "positive",
+    "limitations": [
+      "index-based full-text search, not a page-by-page read of all 3,615 records",
+      "records whose texts are not loaded in the database could not be searched",
+      "an agreement using only the abbreviation AI outside the indexed texts could be missed"
+    ],
+    "checked_at": "2026-11-29",
+    "sources": [
+      {"url": "https://www.law.go.kr/", "retrieved_at": "2026-11-29", "rows": 3615}
+    ]
+  },
+  {
     "id": "mx-sre-treaty-registry-2026",
     "jurisdiction": "MX",
     "series": "SRE Biblioteca Virtual de Tratados Internacionales",
@@ -149,6 +338,130 @@
         "url": "https://www.datosabiertos.gob.pe/dataset/tratados-multilaterales-desde-1826-hasta-el-2026-%E2%80%93-ministerio-de-relaciones-exteriores-%E2%80%93",
         "retrieved_at": "2026-12-01",
         "rows": 1406
+      }
+    ]
+  },
+  {
+    "id": "sg-treaty-series-2026",
+    "jurisdiction": "SG",
+    "series": "Treaties Supplement of the Government Gazette",
+    "method": "mixed",
+    "coverage": "blocked",
+    "source_status": "blocked",
+    "population": {"declared": null, "screened": 0, "unit": "treaty records"},
+    "terms": [],
+    "hits": [
+      {
+        "id": "EUSDTA",
+        "title": "EU–Singapore Digital Trade Agreement (7 May 2025)",
+        "url": "https://data.europa.eu/eli/agree_internation/2026/126/oj/eng",
+        "outcome": "included",
+        "note": "new record; Article 14(1) and footnote 7 to Article 5"
+      },
+      {
+        "id": "ESDEA",
+        "title": "EFTA–Singapore Digital Economy Agreement (25 September 2025)",
+        "url": "https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/singapore/EFTA-SG%20-%20Digital%20Economy%20Agreement.pdf",
+        "outcome": "included",
+        "note": "new record; Article 36-W"
+      }
+    ],
+    "result": "inconclusive",
+    "limitations": [
+      "the public eGazette exposes only 2026 items and has no Treaties Supplement category for that year",
+      "the Singapore Treaties Database is subscription-only, so the 1998–2024 series was not searched instrument by instrument",
+      "the two agreements were located through EU, EFTA, Fedlex and MTI pages, not through the series"
+    ],
+    "checked_at": "2026-11-29",
+    "notes": "The two records were added to the corpus; the series itself remains unscreened, so this is not a negative finding.",
+    "sources": [
+      {"url": "https://www.egazette.gov.sg/", "retrieved_at": "2026-11-29"},
+      {
+        "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/singapore/eu-singapore-agreements_en",
+        "retrieved_at": "2026-11-29"
+      },
+      {
+        "url": "https://www.efta.int/trade-relations/free-trade-network/singapore",
+        "retrieved_at": "2026-11-29"
+      }
+    ]
+  },
+  {
+    "id": "us-tias-2026",
+    "jurisdiction": "US",
+    "series": "TIAS index, U.S. Department of State, 1981–2026",
+    "method": "mixed",
+    "coverage": "partial",
+    "source_status": "online",
+    "population": {"declared": 3213, "screened": 3211, "unit": "treaty item pages"},
+    "terms": [
+      "artificial intelligence",
+      "machine learning",
+      "algorithm",
+      "autonomous",
+      "digital",
+      "cyber",
+      "technology",
+      "science",
+      "research",
+      "innovation",
+      "data",
+      "communications",
+      "electronic",
+      "trade",
+      "economic",
+      "investment",
+      "space"
+    ],
+    "hits": [
+      {
+        "id": "TIAS 21-805",
+        "title": "U.S.–Ecuador Trade Protocol (8 December 2020)",
+        "url": "https://www.state.gov/ecuador-21-805",
+        "outcome": "included",
+        "note": "new record; Annex I, Article 6(7)"
+      },
+      {
+        "id": "TIAS 22-202",
+        "title": "U.S.–Brazil Trade Protocol (19 October 2020)",
+        "url": "https://www.state.gov/brazil-22-202",
+        "outcome": "included",
+        "note": "new record; Annex I, Article 6(7)"
+      }
+    ],
+    "result": "positive",
+    "limitations": [
+      "title-level screen of all 3,211 item pages plus a full-text check of 716 AI-adjacent titles, not a full-text read of every PDF",
+      "three official item pages were unavailable: Mexico 94-308, Tanzania 12824 and Palau 18-919.8",
+      "no depositary register is published for either bilateral protocol"
+    ],
+    "checked_at": "2026-11-29",
+    "notes": "Two index entries could not be recovered (one 2016 and one 2024), giving 3,211 item pages against 3,213 declared.",
+    "sources": [
+      {"url": "https://www.state.gov/ecuador-21-805", "retrieved_at": "2026-11-29"},
+      {"url": "https://www.state.gov/brazil-22-202", "retrieved_at": "2026-11-29"}
+    ]
+  },
+  {
+    "id": "us-treaties-in-force-2026",
+    "jurisdiction": "US",
+    "series": "Treaties in Force 2026, U.S. Department of State",
+    "method": "title_screen",
+    "coverage": "title_only",
+    "source_status": "online",
+    "population": {"declared": null, "screened": 551, "unit": "pages"},
+    "terms": ["artificial intelligence", "digital economy", "cyber"],
+    "hits": [],
+    "result": "negative",
+    "limitations": [
+      "title-level scan of a 551-page volume, not a clause-level search",
+      "bilateral AI provisions inside broadly titled agreements would not appear in a title"
+    ],
+    "checked_at": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://www.state.gov/wp-content/uploads/2026/06/Treaties-in-Force-2026.pdf",
+        "retrieved_at": "2026-11-29"
       }
     ]
   },
