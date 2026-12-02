@@ -912,49 +912,17 @@ def screens_schema() -> dict[str, Any]:
     return _SCREENS_SCHEMA
 
 
-def validate_screens(report: Report) -> None:
-    """Validate the machine-readable register of corpus screens."""
-    path_label = "catalog/screens.json"
-    if not SCREENS_PATH.exists():
-        report.error("screens_missing", path_label, "screen register is missing")
-        return
-    try:
-        screens = load_json(SCREENS_PATH)
-    except json.JSONDecodeError as exc:
-        report.error("screens_invalid_json", path_label, str(exc))
-        return
-    if not isinstance(screens, list):
-        report.error("screens_not_array", path_label, "register must be a JSON array")
-        return
-    try:
-        validator = Draft202012Validator(
-            screens_schema(), format_checker=FormatChecker()
-        )
-        schema_errors = sorted(
-            validator.iter_errors(screens), key=lambda e: list(e.absolute_path)
-        )
-    except Exception as exc:  # a broken schema is a repository error
-        report.error("screens_schema_invalid", path_label, f"cannot load schema: {exc}")
-        return
-    for err in schema_errors:
-        parts = list(err.absolute_path)
-        where = f"{path_label}[{parts[0]}]" if parts else path_label
-        sub = "/".join(str(part) for part in parts[1:]) or "(root)"
-        report.error("screens_schema_error", where, f"{sub}: {err.message}")
-
-    seen: set[str] = set()
-    order: list[str] = []
-    for index, screen in enumerate(screens):
-        where = f"{path_label}[{index}]"
+def _validate_series_screens(
+    records: list[Any], label: str, report: Report
+) -> list[str]:
+    ids: list[str] = []
+    for index, screen in enumerate(records):
+        where = f"{label}[{index}]"
         if not isinstance(screen, dict):
             continue
-
         sid = screen.get("id")
-        if sid in seen:
-            report.error("screens_duplicate_id", where, f"duplicate id {sid!r}")
         if isinstance(sid, str):
-            seen.add(sid)
-            order.append(sid)
+            ids.append(sid)
 
         window = screen.get("window")
         if (
@@ -1013,8 +981,140 @@ def validate_screens(report: Report) -> None:
             report.error(
                 "screens_blocked_result", where, "a blocked screen must be inconclusive"
             )
-    if order != sorted(order):
-        report.error("screens_order", path_label, "records must be sorted by id")
+    return ids
+
+
+def _validate_targeted_checks(
+    records: list[Any], label: str, report: Report, instruments: dict[str, Any]
+) -> list[str]:
+    ids: list[str] = []
+    for index, check in enumerate(records):
+        where = f"{label}[{index}]"
+        if not isinstance(check, dict):
+            continue
+        sid = check.get("id")
+        if isinstance(sid, str):
+            ids.append(sid)
+
+        population = check.get("population") or {}
+        declared = population.get("declared")
+        screened = population.get("screened")
+        if (
+            isinstance(declared, int)
+            and isinstance(screened, int)
+            and screened > declared
+        ):
+            report.error(
+                "screens_population",
+                where,
+                "population.screened exceeds population.declared",
+            )
+
+        outcome = check.get("outcome")
+        coverage = check.get("coverage")
+        terms = check.get("terms") or []
+        limitations = check.get("limitations") or []
+        if outcome in {"included", "excluded"} and not terms:
+            report.error(
+                "screens_terms_missing",
+                where,
+                "a completed check must state its search terms",
+            )
+        if coverage in {"partial", "title_only", "blocked"} and not limitations:
+            report.error(
+                "screens_limits_missing",
+                where,
+                f"coverage {coverage!r} requires at least one limitation",
+            )
+
+        instrument = check.get("instrument") or {}
+        instrument_id = instrument.get("id") if isinstance(instrument, dict) else None
+        if outcome == "included":
+            if not isinstance(instrument_id, str) or not instrument_id:
+                report.error(
+                    "screens_targeted_instrument",
+                    where,
+                    "an included check must name the catalogued instrument",
+                )
+            elif instrument_id not in instruments:
+                report.error(
+                    "screens_targeted_unknown",
+                    where,
+                    f"instrument {instrument_id!r} is not in the catalogue",
+                )
+        if outcome == "excluded" and instrument_id is not None:
+            report.error(
+                "screens_targeted_excluded",
+                where,
+                "an excluded check must not name a catalogued instrument",
+            )
+    return ids
+
+
+def validate_screens(report: Report, instruments: dict[str, Any]) -> None:
+    """Validate the machine-readable register of corpus screens."""
+    path_label = "catalog/screens.json"
+    if not SCREENS_PATH.exists():
+        report.error("screens_missing", path_label, "screen register is missing")
+        return
+    try:
+        screens = load_json(SCREENS_PATH)
+    except json.JSONDecodeError as exc:
+        report.error("screens_invalid_json", path_label, str(exc))
+        return
+    if not isinstance(screens, dict):
+        report.error(
+            "screens_not_object",
+            path_label,
+            "register must be a JSON object with 'series' and 'targeted_checks'",
+        )
+        return
+    series = screens.get("series")
+    if not isinstance(series, list):
+        report.error("screens_series_missing", path_label, "'series' must be an array")
+        series = []
+    targeted = screens.get("targeted_checks")
+    if not isinstance(targeted, list):
+        report.error(
+            "screens_targeted_missing", path_label, "'targeted_checks' must be an array"
+        )
+        targeted = []
+    try:
+        validator = Draft202012Validator(
+            screens_schema(), format_checker=FormatChecker()
+        )
+        schema_errors = sorted(
+            validator.iter_errors(screens), key=lambda e: list(e.absolute_path)
+        )
+    except Exception as exc:  # a broken schema is a repository error
+        report.error("screens_schema_invalid", path_label, f"cannot load schema: {exc}")
+        return
+    for err in schema_errors:
+        parts = list(err.absolute_path)
+        where = path_label
+        for part in parts:
+            where += f"[{part}]" if isinstance(part, int) else f".{part}"
+        report.error("screens_schema_error", where, err.message)
+
+    series_ids = _validate_series_screens(series, f"{path_label}.series", report)
+    targeted_ids = _validate_targeted_checks(
+        targeted, f"{path_label}.targeted_checks", report, instruments
+    )
+    if series_ids != sorted(series_ids):
+        report.error(
+            "screens_order", f"{path_label}.series", "records must be sorted by id"
+        )
+    if targeted_ids != sorted(targeted_ids):
+        report.error(
+            "screens_targeted_order",
+            f"{path_label}.targeted_checks",
+            "records must be sorted by id",
+        )
+    seen: set[str] = set()
+    for sid in series_ids + targeted_ids:
+        if sid in seen:
+            report.error("screens_duplicate_id", path_label, f"duplicate id {sid!r}")
+        seen.add(sid)
 
 
 def load_units(iid: str) -> list[dict[str, Any]]:
@@ -1034,7 +1134,7 @@ def validate(report: Report | None = None) -> Report:
         validate_instrument(inst, report, path.name)
         validate_corpus_text(inst, report)
     validate_candidates(instruments, report)
-    validate_screens(report)
+    validate_screens(report, instruments)
 
     # Cross-instrument references must resolve.
     for iid, inst in instruments.items():
