@@ -42,6 +42,8 @@ python3 tools/make_manifest.py             # regenerate manifests after file cha
 
 ## Git and publication
 
+- The sole author for every commit is `Avvohacker <avvohacker@gmail.com>`.
+
 - The remote is
   `https://github.com/avvohacker/international-ai-cybersecurity-law-corpus`
   (renamed from `international-ai-law-corpus`); use the current name in
